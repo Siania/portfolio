@@ -93,7 +93,7 @@ Redirect: `/projects/fundraising` → `/#marketing` (merged entry).
 ## 8. Success metrics
 
 - **Search appearances** for "Oksana Kozhan" and "performance marketer Rennes" (Google Search Console) — baseline after sitemap submission
-- **CV downloads** and **contact clicks** per week (Vercel Analytics custom events — not yet instrumented, see backlog)
+- **CV downloads** and **contact clicks** per week (Vercel Analytics custom events `cv_download`, `contact_click`, `contact_form_submit`)
 - **Recruiter replies** that reference the portfolio (tracked manually in `job_search_tracker.csv`)
 - **LinkedIn → site** referral visits (Vercel Analytics referrers)
 
@@ -113,9 +113,9 @@ Redirect: `/projects/fundraising` → `/#marketing` (merged entry).
 |---|---|---|
 | B1 | Fill pending metrics (UYS follower growth, attendance, creator network; ATAS partners, registrations, growth) | Oksana |
 | B2 | Confirm language list (site shows 6; brief mentioned 8) | Oksana |
-| B3 | Replace "Open to marketing roles…" in hero and contact with neutral copy (G5) | Claude, on approval |
-| B4 | Add Vercel Analytics custom events for CV download and contact clicks | Claude |
+| B3 | Replace "Open to marketing roles…" in hero and contact with neutral copy (G5) | Done 2026-11-23 (also removed from meta, JSON-LD and CV) |
+| B4 | Add Vercel Analytics custom events for CV download and contact clicks | Done 2026-11-23: `cv_download` (from hero/contact), `contact_click` (email/phone/linkedin), `contact_form_submit` |
 | B5 | Submit sitemap in Google Search Console | Oksana |
 | B6 | Dedicated case-study page for the Marketing Coordinator role (currently inline) | Later |
 | B7 | Helsingin Sanomat partnership: keep off the site unless a public source is found | Oksana |
-| B8 | Accessibility pass (contrast in dim theme, focus states, alt text on posters) | Later |
+| B8 | Accessibility pass (contrast in dim theme, focus states, alt text on posters) | Partly done: global keyboard focus ring; alt text present on all content images. Dim-theme contrast check still to do |

@@ -1,3 +1,4 @@
+import { track } from '@vercel/analytics';
 import { useState } from 'react';
 
 const subjects = ['Legal Inquiry', 'Event Collaboration', 'Marketing Project', 'General'];
@@ -6,6 +7,7 @@ export default function ContactForm({ onSuccess, compact = false }) {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' });
 
   const handleSubmit = (e) => {
+    track('contact_form_submit');
     e.preventDefault();
     const subject = encodeURIComponent(form.subject || 'General');
     const body = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`);

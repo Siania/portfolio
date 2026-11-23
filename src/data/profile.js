@@ -13,7 +13,6 @@ export const profile = {
   name: 'Oksana Kozhan',
   title: 'Performance & Partner Marketer',
   location: 'Based in Rennes, France · EU work-ready (Finland/France)',
-  availability: 'Open to marketing roles — full-time, remote EU or Rennes/France.',
   email: 'oksana.kozhan.fi@gmail.com',
   phone: '+358 45 275 6660',
   linkedin: 'https://www.linkedin.com/in/oksana-kozhan/',

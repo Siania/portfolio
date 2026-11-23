@@ -1,4 +1,5 @@
 import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
+import { track } from '@vercel/analytics';
 import { profile, languages } from '../data/profile';
 
 const ctaStyle = {
@@ -74,11 +75,8 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
         privacy &amp; compliance.
       </p>
 
-      <p className="reveal" style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 8 }}>
+      <p className="reveal" style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 28 }}>
         {profile.location}
-      </p>
-      <p className="reveal" style={{ fontSize: 15, fontWeight: 600, marginBottom: 28 }}>
-        {profile.availability}
       </p>
 
       <div
@@ -96,7 +94,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
         <button type="button" onClick={onCtaClick} className="glass pill" style={ctaStyle}>
           {ctaText}
         </button>
-        <a href={profile.cv} download className="glass pill" style={ctaStyle}>
+        <a href={profile.cv} download className="glass pill" style={ctaStyle} onClick={() => track('cv_download', { from: 'hero' })}>
           Download CV (PDF)
         </a>
       </div>
