@@ -1,10 +1,21 @@
-import { useTypewriter } from '../hooks/useTypewriter';
 import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
+import { profile, languages } from '../data/profile';
 
-const roles = ['Affiliate & Partnerships Manager', 'Partner Success Manager', 'AI Process Optimizer', 'Privacy & Compliance Lawyer'];
+const ctaStyle = {
+  display: 'inline-block',
+  padding: '14px 32px',
+  fontFamily: 'var(--font-accent)',
+  fontWeight: 600,
+  letterSpacing: '0.08em',
+  color: 'inherit',
+  background: 'none',
+  border: '1px solid color-mix(in srgb, var(--accent-neutral) 50%, transparent)',
+  boxShadow: '0 0 24px color-mix(in srgb, var(--accent-neutral) 25%, transparent)',
+  cursor: 'pointer',
+  textDecoration: 'none',
+};
 
 export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
-  const displayRole = useTypewriter(roles);
   const [ref, isVisible] = useRevealOnScroll({ threshold: 0.2 });
 
   return (
@@ -39,82 +50,67 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
       <p
         className="reveal reveal-header"
         style={{
-          fontSize: 'clamp(1rem, 2.5vw, 1.35rem)',
-          color: 'var(--text-secondary)',
-          minHeight: 32,
-          marginBottom: 24,
+          fontSize: 'clamp(1.1rem, 2.8vw, 1.5rem)',
+          fontFamily: 'var(--font-accent)',
+          fontWeight: 600,
+          letterSpacing: '0.04em',
+          marginBottom: 16,
         }}
       >
-        <span>{displayRole}</span>
-        <span style={{ opacity: 0.6 }}>|</span>
+        {profile.title}
       </p>
 
       <p
         className="reveal"
         style={{
-          maxWidth: 480,
+          maxWidth: 560,
           fontSize: 16,
           color: 'var(--text-secondary)',
           lineHeight: 1.7,
-          marginBottom: 28,
+          marginBottom: 12,
         }}
       >
-        Partner Relations & Success Manager — affiliate growth, partner strategy, and AI-optimized
-        processes, built on an LL.B. in privacy and compliance.
+        Marketing, partner growth and campaigns across {languages.length} languages — backed by a law degree in
+        privacy &amp; compliance.
+      </p>
+
+      <p className="reveal" style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 8 }}>
+        {profile.location}
+      </p>
+      <p className="reveal" style={{ fontSize: 15, fontWeight: 600, marginBottom: 28 }}>
+        {profile.availability}
       </p>
 
       <div
         className="reveal"
-        style={{
-          display: 'flex',
-          gap: 12,
-          flexWrap: 'wrap',
-          justifyContent: 'center',
-          marginBottom: 40,
-        }}
+        style={{ display: 'flex', gap: 12, flexWrap: 'wrap', justifyContent: 'center', marginBottom: 40 }}
       >
-        {['Affiliate Growth', 'Partner Success', 'AI Optimization', 'Analytics', 'Compliance'].map((tag) => (
+        {['Performance Marketing', 'Partner & Affiliate Growth', 'Social Media & Content', 'Influencer & UGC', 'Analytics'].map((tag) => (
           <span key={tag} className="glass pill tag-chip" style={{ padding: '8px 18px' }}>
             {tag}
           </span>
         ))}
       </div>
 
-      <button
-        type="button"
-        onClick={onCtaClick}
-        className="glass pill reveal"
-        style={{
-          display: 'inline-block',
-          padding: '14px 32px',
-          fontFamily: 'var(--font-accent)',
-          fontWeight: 600,
-          letterSpacing: '0.08em',
-          color: 'inherit',
-          background: 'none',
-          border: '1px solid color-mix(in srgb, var(--accent-neutral) 50%, transparent)',
-          boxShadow: '0 0 24px color-mix(in srgb, var(--accent-neutral) 25%, transparent)',
-          cursor: 'pointer',
-        }}
-      >
-        {ctaText}
-      </button>
+      <div className="reveal" style={{ display: 'flex', gap: 12, flexWrap: 'wrap', justifyContent: 'center' }}>
+        <button type="button" onClick={onCtaClick} className="glass pill" style={ctaStyle}>
+          {ctaText}
+        </button>
+        <a href={profile.cv} download className="glass pill" style={ctaStyle}>
+          Download CV (PDF)
+        </a>
+      </div>
 
-      {/* Stats row */}
+      {/* Stats row: figures from Meta Business Suite, 20 May 2024 – 22 Mar 2025 */}
       <div
         className="reveal"
-        style={{
-          display: 'flex',
-          gap: 24,
-          marginTop: 64,
-          flexWrap: 'wrap',
-          justifyContent: 'center',
-        }}
+        style={{ display: 'flex', gap: 24, marginTop: 64, flexWrap: 'wrap', justifyContent: 'center' }}
       >
         {[
-          { value: '1.7M+', label: 'Campaign Reach Driven' },
-          { value: '€100,000+', label: 'Funds & Partnerships Raised' },
-          { value: '4+', label: 'Languages Spoken' },
+          { value: '1.9M', label: 'Facebook views driven' },
+          { value: '+57%', label: 'Facebook reach, year on year' },
+          { value: '€100,000+', label: 'Raised through campaigns & partners' },
+          { value: String(languages.length), label: 'Working languages' },
         ].map((stat) => (
           <div key={stat.label} className="glass glass-deep" style={{ padding: '20px 32px', borderRadius: 16 }}>
             <div style={{ fontFamily: 'var(--font-numbers)', fontSize: '2rem', fontWeight: 600, letterSpacing: '0.06em', marginBottom: 6 }}>

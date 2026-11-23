@@ -9,6 +9,7 @@ import EventsSection from '../components/EventsSection';
 import MarketingSection from '../components/MarketingSection';
 import CertificationsSection from '../components/CertificationsSection';
 import ContactSection from '../components/ContactSection';
+import EducationSection from '../components/EducationSection';
 
 function scrollToSection(id) {
   const el = document.getElementById(id);
@@ -37,12 +38,13 @@ export default function HomePage() {
     <div className="scroll-container">
       <Hero onCtaClick={() => scrollToSection('about')} ctaText="Explore My Work ↓" />
       <About />
-      <CertificationsSection asPage={false} />
-      <PartnershipsSection asPage={false} />
-      <AISection asPage={false} />
       <MarketingSection asPage={false} />
+      <PartnershipsSection asPage={false} />
       <EventsSection asPage={false} />
+      <CertificationsSection asPage={false} />
+      <AISection asPage={false} />
       <LegalSection asPage={false} />
+      <EducationSection />
       <ContactSection asPage={false} />
     </div>
   );

@@ -1,22 +1,14 @@
-import { Link } from 'react-router-dom';
 import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
-
-const education = [
-  { name: 'Ivan Franko, Lviv', degree: 'Bachelor of Law', period: '2019–2023', slug: 'ivan-franko' },
-  { name: 'University of Turku', degree: 'Exchange', period: '2022–2023', slug: 'university-of-turku' },
-  { name: 'Aalto Open University', degree: 'Business & Law', period: '2022–Current', slug: 'aalto' },
-  { name: 'Metropolia', degree: 'BBA European Business', period: '2024–Current', slug: 'metropolia' },
-  { name: 'Rennes School of Business', degree: 'Digital Marketing major', period: '2026–2027', slug: 'rennes' },
-];
+import { profile, languages } from '../data/profile';
 
 export default function About() {
   const [ref, isVisible] = useRevealOnScroll();
 
   return (
     <section id="about" ref={ref} className={isVisible ? 'visible' : ''}>
-        <div className="reveal reveal-header">
+      <div className="reveal reveal-header">
         <h2 className="section-title">About</h2>
-        <p className="section-subtitle">Education, background, and journey</p>
+        <p className="section-subtitle">{profile.title}</p>
       </div>
 
       <div
@@ -31,25 +23,20 @@ export default function About() {
         }}
       >
         <div>
-          <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 24, fontSize: 15, textAlign: 'right' }}>
-            Partner Relations & Success Manager at ATAS — managing the affiliate program, building partner growth
-            strategies, and working from performance data. Repetitive work is automated with AI, certified in Claude
-            Code and Oxford&rsquo;s AI programmes. Behind it: an LL.B., privacy-law practice in GDPR and data
-            protection, and a BBA in progress at Metropolia.
+          <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 16, fontSize: 15, textAlign: 'right' }}>
+            I plan and run marketing that people actually respond to. As Marketing Coordinator at the Ukrainian
+            Association in Finland I led social media, design and promotion for every event and campaign for a full
+            year: Facebook reach grew 57% and Instagram reach more than fivefold, and campaigns with partners raised
+            over €100,000.
           </p>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
-            {education.map((edu) => (
-              <Link
-                key={edu.slug}
-                to={`/education/${edu.slug}`}
-                className="glass pill tag-chip"
-                style={{ fontSize: 11, textDecoration: 'none', color: 'inherit' }}
-                title={`${edu.degree} · ${edu.period}`}
-              >
-                {edu.name} — {edu.degree} →
-              </Link>
-            ))}
-          </div>
+          <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 16, fontSize: 15, textAlign: 'right' }}>
+            Today I run partner strategy for incoming affiliates at ATAS, a trading software company: deal terms,
+            onboarding, performance reviews and reporting I automate with AI. A law degree with privacy and GDPR
+            practice means I build campaigns and partner programs that stay compliant.
+          </p>
+          <p style={{ color: 'var(--text-muted)', lineHeight: 1.8, marginBottom: 0, fontSize: 14, textAlign: 'right' }}>
+            {profile.location} · {languages.map((l) => `${l.name} (${l.level.toLowerCase()})`).join(', ')}
+          </p>
         </div>
         <div style={{ display: 'flex', justifyContent: 'center' }}>
           <div className="profile-photo-glass reveal">

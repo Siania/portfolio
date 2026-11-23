@@ -3,22 +3,31 @@ import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
 import { useContactModal } from '../context/ContactModalContext';
 import GlassDivider from './GlassDivider';
 
+// Figures still to be confirmed by Oksana; a result line renders only once its value is filled in.
+const pendingResults = [
+  { label: 'partners managed', value: null },
+  { label: 'new partner registrations per month', value: null },
+  { label: 'revenue or partner growth', value: null },
+];
+
 const currentRole = {
   slug: 'atas',
   title: 'Partner Relations & Success Manager',
   org: 'ATAS',
-  period: '2026 – Current',
+  period: '2026 – Present',
   content: [
-    'Affiliate program managed end to end — from partner intake to long-term account growth',
-    'Individual growth strategies per partner, built on performance data',
-    'Commercial terms negotiated across CPA, revenue share, and hybrid structures',
-    'Reporting and internal documentation kept accurate, automated where possible',
+    'Lead strategy for incoming affiliate partners, from application review and vetting to onboarding, so approved partners start sending traffic without back-and-forth',
+    'Negotiate CPA, revenue share and hybrid terms partner by partner, moving top performers to better terms when their numbers justify it',
+    'Run traffic quality and fraud checks, catching risky partners at onboarding instead of at payout',
+    'Automated per-partner reporting with Claude Code, replacing manual weekly reports and freeing time for partner strategy',
+    'Work with partners worldwide in English, Ukrainian and Russian',
+    ...pendingResults.filter((r) => r.value).map((r) => `${r.value} ${r.label}`),
   ],
-  tags: ['Affiliate Program', 'Partner Success', 'Deal Structuring', 'Performance Analytics'],
+  tags: ['Partner Strategy', 'Affiliate Program', 'Deal Structuring', 'Performance Analytics', 'AI Reporting'],
 };
 
 const lifecycle = [
-  { stage: '01', title: 'Recruit', desc: 'Partners vetted for audience fit, traffic quality, and compliance.' },
+  { stage: '01', title: 'Vet', desc: 'Incoming partners reviewed for audience fit, traffic quality, and compliance.' },
   { stage: '02', title: 'Onboard', desc: 'Tracking, creatives, and terms delivered clearly, so traffic starts fast.' },
   { stage: '03', title: 'Optimize', desc: 'Conversion and cost reviewed weekly; effort follows the data.' },
   { stage: '04', title: 'Grow', desc: 'Proven partners scaled into new geos, formats, and better terms.' },
@@ -50,7 +59,7 @@ export default function PartnershipsSection({ asPage = false }) {
       <section id="partnerships" ref={ref} className={isVisible ? 'visible' : ''}>
         <div className="reveal reveal-header">
           <div className="accent-line" style={{ background: accent }} />
-          <h2 className="section-title">Partnerships & Affiliates</h2>
+          <h2 className="section-title">Partner & Affiliate Growth</h2>
           <p className="section-subtitle">Affiliate Programs · Partner Success · Performance Analytics</p>
         </div>
 

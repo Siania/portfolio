@@ -27,8 +27,11 @@ const cards = [
     title: 'Event & Content Manager',
     org: 'Association of Lawyers of Ukraine',
     period: 'Sep 2019 – Dec 2022',
-    content: ['Organized legal events for major law firms and students'],
-    tags: ['Legal Events', 'Content Strategy'],
+    content: [
+      'Organized legal events for major law firms and students',
+      'Planned and delivered each event end to end — agenda, speakers, logistics, follow-up',
+    ],
+    tags: ['Legal Events', 'Content Strategy', 'Project Management'],
   },
   {
     title: 'Lawyer Assistant',

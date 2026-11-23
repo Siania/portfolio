@@ -8,7 +8,7 @@
 export const coursesByInstitution = {
   'ivan-franko': {
     name: 'Ivan Franko National University of Lviv',
-    period: '2019–2023',
+    period: '2018–2023',
     programme: 'Bachelor of Law',
     description: 'Law degree with comprehensive studies in civil, criminal, and international law.',
     courses: [
@@ -151,7 +151,7 @@ export const institutionSummaries = {
     slug: 'ivan-franko',
     name: 'Ivan Franko National University of Lviv',
     degree: 'Bachelor of Law',
-    period: '2019–2023',
+    period: '2018–2023',
     shortName: 'Ivan Franko, Lviv',
     description: 'Law degree with comprehensive studies in civil, criminal, and international law.',
   },

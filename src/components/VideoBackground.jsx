@@ -1,4 +1,4 @@
-import { useRef, useEffect, useState } from 'react';
+import { useRef, useEffect, useState, useSyncExternalStore } from 'react';
 import { createPortal } from 'react-dom';
 
 /**
@@ -6,11 +6,14 @@ import { createPortal } from 'react-dom';
  * Skipped entirely on small screens and for users who prefer reduced motion; the poster
  * carries the look in those cases, so nothing downloads the video needlessly.
  */
+const subscribeNoop = () => () => {};
 const SKIP_QUERY = '(max-width: 768px), (prefers-reduced-motion: reduce)';
 
 export default function VideoBackground() {
   const videoRef = useRef(null);
   const [visible, setVisible] = useState(true);
+  // false during pre-rendering and hydration, true afterwards: the portal needs document.body.
+  const mounted = useSyncExternalStore(subscribeNoop, () => true, () => false);
   const [playVideo, setPlayVideo] = useState(() =>
     typeof window === 'undefined' ? true : !window.matchMedia(SKIP_QUERY).matches
   );
@@ -65,5 +68,6 @@ export default function VideoBackground() {
     </div>
   );
 
+  if (!mounted) return null;
   return createPortal(content, document.body);
 }

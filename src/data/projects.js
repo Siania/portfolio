@@ -2,9 +2,8 @@ export const eventProjects = {
   slush: {
     slug: 'slush',
     summary: [
-      'Info team volunteer at Slush 2025 — world\'s leading founder-focused startup event',
-      'Guided hundreds of international attendees, critical problem solving, AI-tools for customer support',
-      'Process improvement and feedback for 1,600 person event',
+      'Guided hundreds of international attendees at Slush 2025 (13,000 attendees) and fed process improvements back to the organisers',
+      "Recognised in a signed reference from Slush's Head of People",
     ],
     title: 'Info Team Volunteer',
     org: 'Slush',
@@ -31,23 +30,22 @@ export const eventProjects = {
     section: 'partnerships',
     title: 'Partner Relations & Success Manager',
     org: 'ATAS',
-    period: '2026 – Current',
+    period: '2026 – Present',
     logo: '/projects/atas/logo.png',
     imageAlt: 'ATAS',
     content: [
-      'Affiliate program managed end to end — intake, vetting, onboarding, activation, and account growth',
-      'Individual growth strategies per partner: traffic mix, offers, creatives, and payout structure',
-      'Commercial terms negotiated across CPA, revenue share, and hybrid models',
-      'Partner performance analysed — conversion, acquisition cost, retention, traffic quality — and translated into action',
-      'Reporting and internal documentation kept accurate, with AI workflows handling the repetitive work',
+      'Lead strategy for incoming affiliate partners, from application review and vetting to onboarding, activation and account growth',
+      'Build an individual plan per partner covering formats, platforms, materials and payout terms',
+      'Negotiate CPA, revenue share and hybrid terms, moving top performers to better terms when their numbers justify it',
+      'Review conversion, acquisition cost, retention and traffic quality, and run fraud checks before payouts',
+      'Automated per-partner reporting with Claude Code, replacing manual weekly reports',
     ],
-    tags: ['Affiliate Program', 'Partner Success', 'Deal Structuring', 'Performance Analytics', 'AI Automation', 'Compliance'],
+    tags: ['Partner Strategy', 'Affiliate Program', 'Deal Structuring', 'Performance Analytics', 'AI Reporting', 'Compliance'],
   },
   'young-fashion-show': {
     slug: 'young-fashion-show',
     summary: [
-      'Business support and partnerships coordination at YFS — global runway fashion tour for kids and teens',
-      'Collaboration with modeling agencies, designers, and brands across U.S. cities',
+      'Coordinated partnerships with modeling schools, talent agencies, designers and brands for multi-city U.S. runway events',
     ],
     title: 'Business Assistant & Partnerships Coordinator',
     org: 'Young Fashion Show',
@@ -58,6 +56,7 @@ export const eventProjects = {
     content: [
       'Business support and partnerships coordination at YFS — the global runway fashion tour for kids and teens ages 3–18',
       'Collaboration with modeling schools, talent agencies, designers, and brands across the U.S.',
+      'Partner timelines and deliverables coordinated across multi-city runway events',
       'Support for large-scale fashion events in Miami, LA, Chicago, New York, and other cities',
     ],
     tags: ['Partnerships', 'Fashion Events', 'Kids & Teens', 'Event Coordination', 'Business Development'],
@@ -71,7 +70,7 @@ export const eventProjects = {
     ],
     title: 'Co-Organizer',
     org: 'Nordic Ukraine Advocacy Summit',
-    period: '2025',
+    period: 'June 2024',
     image: '/projects/nordic-summit/group-hall.png',
     imageAlt: 'Nordic Ukraine Advocacy Summit — participants with Ukrainian flag',
     images: [
@@ -84,35 +83,17 @@ export const eventProjects = {
       'Co-organized a summit dedicated to fostering dialogue and strengthening advocacy efforts for Ukraine within the Nordic region',
       'Brought together CSO representatives from across the Nordic countries to discuss strategies and share insights',
       'Focused on supporting Ukraine\'s sovereignty, democracy, and economic development',
+      'Planned and coordinated a two-day programme in Helsinki — panels, workshops, 25+ organisations, a session at the Finnish Parliament, and a signed joint declaration',
     ],
     testimonial: 'A special thank you to all the speakers, panelists, and participants who contributed their expertise and enthusiasm, making this summit an inspiring and impactful event. Your dedication to this important cause is truly commendable. Together, we are stronger, and together, we can make a meaningful difference.',
     linkedIn: 'https://www.linkedin.com/posts/oksana-kozhan_i-am-thrilled-to-announce-that-i-had-the-activity-7209493722135220225-eXMS',
-    tags: ['Advocacy', 'Nordic', 'CSOs', 'Ukraine', 'Summit'],
-  },
-  fundraising: {
-    slug: 'fundraising',
-    summary: [
-      'Fundraising campaign: raised €100,000+',
-      'Partnerships: Helsingin Sanomat, Helsinki Book Fair, Maailma kylässä, Finnish Parliament',
-      'Kamina Keräys campaign, MobilePay, published in Ilta-Sanomat',
-    ],
-    title: 'Fundraising & Partnerships',
-    org: 'Ukrainalaisten yhdistys Suomessa',
-    period: 'May 2024 – May 2025',
-    highlight: '€100,000+',
-    image: 'https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=1200&q=85',
-    imageAlt: 'Fundraising and community events',
-    content: [
-      'Fundraising campaign: raised €100,000+',
-      'Partnerships: Helsingin Sanomat, Helsinki Book Fair, Maailma kylässä, Finnish Parliament',
-      'Kamina Keräys campaign, MobilePay, published in Ilta-Sanomat',
-    ],
-    tags: ['Fundraising', '€100K+', 'Government Relations', 'Helsinki', 'Partnerships'],
+    tags: ['Advocacy', 'Nordic', 'CSOs', 'Ukraine', 'Summit', 'Project Management'],
   },
   'vpeb-music': {
     slug: 'vpeb-music',
     summary: [
-      'Event marketing campaigns, social media schedules, sponsor communication, ticketing',
+      "Built VPEB Music's social presence from zero across Instagram, Facebook, LinkedIn, Threads and TikTok",
+      'Reached 623 accounts and 3.2K views in 30 days (14 Jun – 13 Jul 2025), then ran ads, sponsors and ticketing to show night',
     ],
     title: 'Marketing Lead',
     org: 'VPEB Music',
@@ -130,34 +111,41 @@ export const eventProjects = {
       'Managed all social media, advertising, and outreach efforts',
       'Guided and worked with volunteer Ellen R. in bringing content to life',
       'Connected with people online and offline, inviting them into the nostalgic spirit of the show',
+      'Ran the marketing as a 4-month project — campaign timeline, sponsors, advertising, and ticketing',
     ],
     testimonial: 'But more than the tasks themselves, this project reminded me of the magic of music marketing—it\'s not only about filling seats, but about creating a feeling before the first note is even played. Seeing the hall light up with people, friendship, and support was the best reward of all.',
     linkedIn: 'https://www.linkedin.com/feed/update/urn:li:activity:7371483077665083392/',
-    tags: ['Music Events', 'Ticketing', 'Sponsor Relations', 'Social Media', 'Event Marketing'],
+    tags: ['Music Events', 'Ticketing', 'Sponsor Relations', 'Social Media', 'Event Marketing', 'Project Management'],
   },
   'lawyers-association': {
     slug: 'lawyers-association',
     summary: [
-      'Legal events for law firms and students, venue and speaker coordination',
+      'Organised legal events for law firms and students over three years, handling agenda, speakers and logistics',
     ],
     title: 'Event & Content Manager',
     org: 'Association of Lawyers of Ukraine',
     period: 'Sep 2019 – Dec 2022',
     image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1200&q=85',
     imageAlt: 'Legal professional event',
-    content: ['Legal events for law firms and students, venue and speaker coordination'],
-    tags: ['Legal Events', 'Speakers', 'Coordination'],
+    content: [
+      'Legal events for law firms and students, venue and speaker coordination',
+      'Events planned and delivered end to end — agenda, speakers, logistics, and follow-up',
+    ],
+    tags: ['Legal Events', 'Speakers', 'Coordination', 'Project Management'],
   },
 };
 
 export const marketingProjects = {
   'kamina-kerays': {
     slug: 'kamina-kerays',
+    summary: [
+      'Designed the Kamiina Keräys winter fundraising campaign for the Ukrainian Association in Finland, which raised €43,367 and funded 260 stoves',
+    ],
     section: 'marketing',
     title: 'Campaign Design',
     org: 'Ukrainalaisten yhdistys Suomessa',
     period: '2024',
-    highlight: '€43,000 raised',
+    highlight: '€43,367 raised · 260 stoves',
     image: '/projects/kamina-kerays/campaign.png',
     imageAlt: 'Kamina Keräys — stove fundraising campaign',
     content: [
@@ -169,6 +157,9 @@ export const marketingProjects = {
   },
   'helsingin-kirjamessut': {
     slug: 'helsingin-kirjamessut',
+    summary: [
+      "Designed the session visuals for the Ukrainian Association's Ukraine Season programme at the Helsinki Book Fair",
+    ],
     section: 'marketing',
     title: 'Presentation Design',
     org: 'Helsingin Kirjamessut (Helsinki Book Fair)',
@@ -184,12 +175,12 @@ export const marketingProjects = {
   },
 };
 
-/** Display order for the Events section; ATAS is featured under Partnerships instead. */
-export const eventOrder = [
-  'nordic-summit',
-  'fundraising',
+/** Display order for "Selected projects & volunteering" (short gigs, below the paid roles). */
+export const selectedProjectOrder = [
+  'vpeb-music',
   'young-fashion-show',
   'slush',
-  'vpeb-music',
+  'kamina-kerays',
+  'helsingin-kirjamessut',
   'lawyers-association',
 ];

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
 import { useContactModal } from '../context/ContactModalContext';
 import GlassDivider from './GlassDivider';
+import { uysRole, uysMetrics, uysPendingMetrics, uysBullets, uysEvents, uysPartners, uysProof } from '../data/uys';
 
 const marketingTypes = {
   posterDesign: {
@@ -14,41 +15,7 @@ const marketingTypes = {
       { name: 'The Rainbow / Raiduha', event: 'Film screening', date: '10.11', venue: 'Cinema Orion, Helsinki' },
     ],
   },
-  uys: {
-    title: 'Ukrainalaisten yhdistys Suomessa',
-    subtitle: 'Digital Content · Fundraising Campaigns · Visual & Brand Design',
-    org: 'Ukrainalaisten yhdistys Suomessa',
-    period: 'May 2024 – May 2025',
-    highlight: '1.7M+ Views · €43K Raised',
-    content: [
-      'Digital content strategy driving 1.7M views on Facebook, 396K on Instagram — community engagement, advocacy content, targeted advertising',
-      'Kamina Keräys fundraising campaign — €43,000 raised, MobilePay coordination, published in Ilta-Sanomat, presented at Helsingin Kirjamessut',
-      'Poster design and brand visuals — Shchedryk Ukrainian Youth Choir concert at Helsinki Cathedral, movie posters, social media graphics',
-    ],
-    tags: ['Social Media', 'Content Strategy', 'Fundraising', 'Kamina Keräys', 'Poster Design', 'Branding'],
-  },
-  coordination: {
-    title: 'Marketing Coordination',
-    cards: [
-      {
-        org: 'VPEB Music',
-        period: 'Jun–Sep 2025',
-        content: [
-          'Coordinate event marketing campaigns',
-          'Social media promotion schedules',
-          'Community engagement strategies',
-        ],
-        tags: ['Event Marketing', 'Social Media', 'Community'],
-      },
-    ],
-  },
 };
-
-const academic = [
-  { title: 'Market Entry Strategy — Rhode Skin into Finland', desc: 'Full marketing plan for US beauty brand entering Finnish market. Competitor analysis, target demographics, digital marketing tactics.', tags: ['Market Research', 'Brand Strategy', 'Finland', 'Beauty Industry'] },
-  { title: 'Sustainability Strategy — Nova Post', desc: 'Comprehensive ESG framework presentation aligned with EU sustainability standards.', tags: ['ESG', 'Sustainability', 'Corporate Strategy', 'EU Standards'] },
-  { title: 'Applied Project — Visiontech Solutions', desc: 'Business process improvements for multinational operations.', tags: ['Operations', 'Multinational', 'Process Design'] },
-];
 
 const tools = [
   'Google Analytics 4',
@@ -91,12 +58,86 @@ export default function MarketingSection({ asPage = false }) {
         <div className="reveal reveal-header">
           <div className="accent-line" style={{ background: 'var(--accent-marketing)' }} />
           <h2 className="section-title">Marketing</h2>
-          <p className="section-subtitle">Digital Strategy · Social Media · Brand Growth</p>
+          <p className="section-subtitle">Performance · Social Media · Campaigns · Design</p>
         </div>
 
         <div style={{ maxWidth: 900, margin: '0 auto' }}>
+          {/* Marketing Coordinator — lead experience entry */}
+          <div className="glass-deep section-marketing reveal" style={{ padding: 28, borderRadius: 16, marginBottom: 32 }}>
+            <h3 style={{ fontFamily: 'var(--font-accent)', fontSize: 20, fontWeight: 600, letterSpacing: '0.04em', marginBottom: 4 }}>
+              {uysRole.title} · {uysRole.org}
+            </h3>
+            <p style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 20 }}>
+              {uysRole.orgEn} · {uysRole.location} · {uysRole.period}
+            </p>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: 12, marginBottom: 20 }}>
+              {[
+                ...uysMetrics,
+                ...[
+                  uysPendingMetrics.followerGrowth && { value: uysPendingMetrics.followerGrowth, label: 'Followers' },
+                  uysPendingMetrics.eventAttendance && { value: uysPendingMetrics.eventAttendance, label: 'Event attendance' },
+                  uysPendingMetrics.creatorsInNetwork && { value: uysPendingMetrics.creatorsInNetwork, label: 'Creators in network' },
+                ].filter(Boolean),
+              ].map((m) => (
+                <div key={m.label} className="glass" style={{ padding: '14px 16px', borderRadius: 12 }}>
+                  <div style={{ fontFamily: 'var(--font-numbers)', fontSize: 22, fontWeight: 600, color: 'var(--accent-marketing)' }}>{m.value}</div>
+                  <div style={{ fontSize: 12, color: 'var(--text-secondary)', marginTop: 4 }}>{m.label}</div>
+                </div>
+              ))}
+            </div>
+            <p style={{ fontSize: 12, color: 'var(--text-muted)', marginBottom: 16 }}>
+              Meta Business Suite, 20 May 2024 – 22 Mar 2025 vs the previous year.
+            </p>
+            <ul style={{ marginBottom: 16, paddingLeft: 20, color: 'var(--text-secondary)', lineHeight: 1.7 }}>
+              {uysBullets.map((line) => <li key={line}>{line}</li>)}
+            </ul>
+            {uysEvents.length > 0 && (
+              <>
+                <h4 style={{ fontFamily: 'var(--font-accent)', fontSize: 15, fontWeight: 600, letterSpacing: '0.04em', margin: '20px 0 10px' }}>Events &amp; campaigns marketed</h4>
+                <ul style={{ marginBottom: 16, paddingLeft: 20, color: 'var(--text-secondary)', lineHeight: 1.7, fontSize: 14 }}>
+                  {uysEvents.map((e) => (
+                    <li key={e.name}>
+                      <strong style={{ color: 'var(--text-primary)' }}>{e.name}</strong>
+                      {e.date && ` · ${e.date}`}{e.venue && ` · ${e.venue}`}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {uysPartners.length > 0 && (
+              <p style={{ fontSize: 14, color: 'var(--text-secondary)', marginBottom: 16 }}>
+                <strong style={{ color: 'var(--text-primary)' }}>Partners: </strong>{uysPartners.join(' · ')}
+              </p>
+            )}
+            {uysProof.length > 0 && (
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 20 }}>
+                {uysProof.map((p) => (
+                  <a key={p.url} href={p.url} target="_blank" rel="noopener noreferrer" className="tag-chip" style={{ textDecoration: 'none', color: 'inherit', borderColor: 'color-mix(in srgb, var(--accent-marketing) 50%, transparent)' }}>
+                    {p.label} ↗
+                  </a>
+                ))}
+              </div>
+            )}
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 12 }}>
+              {[
+                { to: '/projects/nordic-summit', img: '/projects/nordic-summit/group-hall.png', name: 'Nordic Ukraine Advocacy Summit' },
+                { to: '/projects/kamina-kerays', img: '/projects/kamina-kerays/campaign.png', name: 'Kamina Keräys campaign' },
+              ].map((p) => (
+                <Link key={p.to} to={p.to} className="glass" style={{ display: 'flex', alignItems: 'center', gap: 14, borderRadius: 12, overflow: 'hidden', textDecoration: 'none', color: 'inherit' }}>
+                  <div style={{ width: 96, flexShrink: 0, aspectRatio: '16/9', overflow: 'hidden' }}>
+                    <img src={p.img} alt={p.name} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+                  </div>
+                  <div style={{ padding: '10px 14px 10px 0', flex: 1 }}>
+                    <strong style={{ fontSize: 14, display: 'block' }}>{p.name}</strong>
+                    <span style={{ fontSize: 12, color: 'var(--accent-marketing)' }}>View project →</span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+
           {/* Poster Design — Designs showcase */}
-          <SubsectionHeader title={marketingTypes.posterDesign.title} subtitle={marketingTypes.posterDesign.subtitle} first />
+          <SubsectionHeader title={marketingTypes.posterDesign.title} subtitle={marketingTypes.posterDesign.subtitle} />
           <div className="glass-deep section-marketing reveal" style={{ padding: 0, borderRadius: 16, marginBottom: 24, overflow: 'hidden' }}>
             <img
               src="/poster-designs.png"
@@ -116,87 +157,6 @@ export default function MarketingSection({ asPage = false }) {
               </div>
             </div>
           </div>
-
-          {/* Ukrainalaisten yhdistys Suomessa — combined role, one card */}
-          <SubsectionHeader title={marketingTypes.uys.title} subtitle={marketingTypes.uys.subtitle} />
-          <div className="glass-deep section-marketing reveal" style={{ padding: 28, borderRadius: 16, marginBottom: 20 }}>
-            <p style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 8 }}>{marketingTypes.uys.period}</p>
-            <p style={{ fontFamily: 'var(--font-numbers)', fontSize: 24, fontWeight: 600, letterSpacing: '0.04em', color: 'var(--accent-marketing)', marginBottom: 12 }}>{marketingTypes.uys.highlight}</p>
-            <ul style={{ marginBottom: 16, paddingLeft: 20, color: 'var(--text-secondary)', lineHeight: 1.7 }}>
-              {marketingTypes.uys.content.map((line) => <li key={line}>{line}</li>)}
-            </ul>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 20 }}>
-              {marketingTypes.uys.tags.map((tag) => (
-                <span key={tag} className="tag-chip" style={{ borderColor: 'color-mix(in srgb, var(--accent-marketing) 50%, transparent)' }}>{tag}</span>
-              ))}
-            </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 12 }}>
-              <Link
-                to="/projects/kamina-kerays"
-                className="glass"
-                style={{ display: 'flex', alignItems: 'center', gap: 14, padding: 0, borderRadius: 12, overflow: 'hidden', textDecoration: 'none', color: 'inherit' }}
-              >
-                <div style={{ width: 96, flexShrink: 0, aspectRatio: '16/9', overflow: 'hidden' }}>
-                  <img
-                    src="/projects/kamina-kerays/campaign.png"
-                    alt="Kamina Keräys campaign design"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-                  />
-                </div>
-                <div style={{ padding: '10px 14px 10px 0', flex: 1 }}>
-                  <strong style={{ fontSize: 14, display: 'block' }}>Kamina Keräys</strong>
-                  <span style={{ fontSize: 12, color: 'var(--accent-marketing)' }}>View project →</span>
-                </div>
-              </Link>
-              <Link
-                to="/projects/helsingin-kirjamessut"
-                className="glass"
-                style={{ display: 'flex', alignItems: 'center', gap: 14, padding: 0, borderRadius: 12, overflow: 'hidden', textDecoration: 'none', color: 'inherit' }}
-              >
-                <div style={{ width: 96, flexShrink: 0, aspectRatio: '16/9', overflow: 'hidden' }}>
-                  <img
-                    src="/projects/helsingin-kirjamessut/presentation.png"
-                    alt="Helsingin Kirjamessut presentation design"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-                  />
-                </div>
-                <div style={{ padding: '10px 14px 10px 0', flex: 1 }}>
-                  <strong style={{ fontSize: 14, display: 'block' }}>Helsingin Kirjamessut</strong>
-                  <span style={{ fontSize: 12, color: 'var(--accent-marketing)' }}>View project →</span>
-                </div>
-              </Link>
-            </div>
-          </div>
-
-          {/* Marketing Coordination */}
-          <SubsectionHeader title={marketingTypes.coordination.title} />
-          {marketingTypes.coordination.cards.map((card, i) => (
-            <div key={i} className="glass-deep section-marketing reveal" style={{ padding: 28, borderRadius: 16, marginBottom: 20 }}>
-              <h4 style={{ fontFamily: 'var(--font-accent)', fontSize: 16, fontWeight: 600, letterSpacing: '0.04em', marginBottom: 4 }}>{card.org}</h4>
-              {card.period && <p style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 12 }}>{card.period}</p>}
-              <ul style={{ marginBottom: 16, paddingLeft: 20, color: 'var(--text-secondary)', lineHeight: 1.7 }}>
-                {card.content.map((line) => <li key={line}>{line}</li>)}
-              </ul>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-                {card.tags.map((tag) => (
-                  <span key={tag} className="tag-chip" style={{ borderColor: 'color-mix(in srgb, var(--accent-marketing) 50%, transparent)' }}>{tag}</span>
-                ))}
-              </div>
-            </div>
-          ))}
-
-          <SubsectionHeader title="Academic Projects" />
-          {academic.map((item) => (
-            <div key={item.title} className="glass-deep section-marketing reveal" style={{ padding: 28, borderRadius: 16, marginBottom: 20 }}>
-              <h4 style={{ fontFamily: 'var(--font-accent)', fontSize: 16, fontWeight: 600, letterSpacing: '0.03em', marginBottom: 8 }}>{item.title}</h4>
-              <p style={{ color: 'var(--text-secondary)', lineHeight: 1.7, marginBottom: 12 }}>{item.desc}</p>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-                {item.tags.map((tag) => (
-                  <span key={tag} className="tag-chip" style={{ borderColor: 'color-mix(in srgb, var(--accent-marketing) 50%, transparent)' }}>{tag}</span>
-                ))}
-              </div>
-            </div>
-          ))}
 
           <SubsectionHeader title="Tools" />
           <div className="glass reveal" style={{ padding: 24, borderRadius: 16, marginBottom: 32 }}>
