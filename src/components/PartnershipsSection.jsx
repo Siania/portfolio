@@ -16,7 +16,7 @@ const currentRole = {
   slug: 'atas',
   title: 'Partner Relations & Success Manager',
   org: 'ATAS',
-  period: 'Feb 2026 – Present',
+  period: 'Feb 2026 – Present · Full-time contract',
   content: [
     ...pendingResults.filter((r) => r.value).map((r) => r.label),
     'Lead strategy for incoming affiliate partners, from application review and vetting to onboarding, so approved partners start sending traffic without back-and-forth',

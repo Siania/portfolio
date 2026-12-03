@@ -6,7 +6,7 @@ const cards = [
   {
     title: 'Privacy Lawyer',
     org: 'Legal IT Group',
-    period: 'Sep 2025 – Sep 2026 (1 year)',
+    period: 'Sep 2025 – Sep 2026 · Full-time contract',
     content: [
       'GDPR & data protection compliance for IT clients in USA and UAE',
       'Drafting privacy policies, DPAs, and compliance documentation',
