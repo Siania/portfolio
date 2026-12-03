@@ -122,7 +122,7 @@ export default function MarketingSection({ asPage = false }) {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 12 }}>
               {[
                 { to: '/projects/nordic-summit', img: '/projects/nordic-summit/group-hall.png', name: 'Nordic Ukraine Advocacy Summit' },
-                { to: '/projects/kamina-kerays', img: '/projects/kamina-kerays/campaign.png', name: 'Kamina Keräys campaign' },
+                { to: '/projects/kamina-kerays', img: '/projects/kamina-kerays/campaign.png', name: 'Kamiina Keräys campaign' },
               ].map((p) => (
                 <Link key={p.to} to={p.to} className="glass" style={{ display: 'flex', alignItems: 'center', gap: 14, borderRadius: 12, overflow: 'hidden', textDecoration: 'none', color: 'inherit' }}>
                   <div style={{ width: 96, flexShrink: 0, aspectRatio: '16/9', overflow: 'hidden' }}>

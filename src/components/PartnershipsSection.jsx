@@ -21,6 +21,7 @@ const currentRole = {
     'Negotiate CPA, revenue share and hybrid terms partner by partner, moving top performers to better terms when their numbers justify it',
     'Run traffic quality and fraud checks, catching risky partners at onboarding instead of at payout',
     'Automated per-partner reporting with Claude Code, replacing manual weekly reports and freeing time for partner strategy',
+    'Built the partnership management hub I run the program from daily: data pipeline, KPI dashboard, partner prioritisation, mention monitoring and a built-in Claude assistant',
     'Work with partners worldwide in English, Ukrainian and Russian',
     ...pendingResults.filter((r) => r.value).map((r) => `${r.value} ${r.label}`),
   ],
@@ -31,21 +32,20 @@ const lifecycle = [
   { stage: '01', title: 'Vet', desc: 'Incoming partners reviewed for audience fit, traffic quality, and compliance.' },
   { stage: '02', title: 'Onboard', desc: 'Tracking, creatives, and terms delivered clearly, so traffic starts fast.' },
   { stage: '03', title: 'Optimize', desc: 'Conversion and cost reviewed weekly; effort follows the data.' },
-  { stage: '04', title: 'Grow', desc: 'Proven partners scaled into new geos, formats, and better terms.' },
+  { stage: '04', title: 'Grow', desc: 'Top performers moved to better terms when their numbers justify it.' },
 ];
 
 const dealModels = [
   { name: 'CPA', desc: 'Predictable acquisition cost, ideal for testing new partners.' },
-  { name: 'Revenue Share', desc: 'Long-term alignment; rewards player quality over volume.' },
+  { name: 'Revenue Share', desc: 'Long-term alignment; rewards customer quality over volume.' },
   { name: 'Hybrid', desc: 'Covers partner upfront cost while keeping retention shared.' },
-  { name: 'Flat / Tenancy', desc: 'Premium placement, measured against the traffic it delivers.' },
 ];
 
 const metrics = [
-  'NGR per partner',
-  'Retention & churn',
+  'Conversion',
+  'Acquisition cost',
+  'Retention',
   'Traffic quality',
-  'Geo & source segmentation',
 ];
 
 export default function PartnershipsSection({ asPage = false }) {
@@ -142,7 +142,7 @@ export default function PartnershipsSection({ asPage = false }) {
               A law degree and privacy-law practice behind every partner decision: risk caught at onboarding, not at audit.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-              {['GDPR', 'Responsible Advertising', 'Licensing & Geo', 'Contracts & DPAs'].map((tag) => (
+              {['GDPR', 'Contracts & DPAs', 'Partner vetting', 'Fraud checks'].map((tag) => (
                 <span key={tag} className="tag-chip" style={{ borderColor: `color-mix(in srgb, ${accent} 50%, transparent)` }}>{tag}</span>
               ))}
             </div>
@@ -165,8 +165,8 @@ export default function PartnershipsSection({ asPage = false }) {
               margin: '0 auto',
             }}
           >
-            <p style={{ fontSize: 15, color: 'var(--text-primary)', fontWeight: 600 }}>Hiring for business development or partnerships?</p>
-            <p style={{ fontSize: 13, color: accent, marginTop: 6 }}>Let&rsquo;s talk →</p>
+            <p style={{ fontSize: 15, color: 'var(--text-primary)', fontWeight: 600 }}>Discuss a partnership role</p>
+            <p style={{ fontSize: 13, color: accent, marginTop: 6 }}>Get in touch →</p>
           </div>
         </div>
         <SectionCertifications area="partnerships" accent="var(--accent-partners)" />

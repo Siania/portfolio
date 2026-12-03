@@ -1,7 +1,7 @@
 import { track } from '@vercel/analytics';
 import { useState } from 'react';
 
-const subjects = ['Legal Inquiry', 'Event Collaboration', 'Marketing Project', 'General'];
+const subjects = ['Partnerships / BD role', 'Partnership proposal', 'Marketing Project', 'Legal Inquiry', 'General'];
 
 export default function ContactForm({ onSuccess, compact = false }) {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' });

@@ -30,7 +30,7 @@ const cards = [
     period: 'Sep 2019 – Dec 2022',
     content: [
       'Organized legal events for major law firms and students',
-      'Planned and delivered each event end to end — agenda, speakers, logistics, follow-up',
+      'Planned and delivered each event end to end: agenda, speakers, logistics, follow-up',
     ],
     tags: ['Legal Events', 'Content Strategy', 'Project Management'],
   },

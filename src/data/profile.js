@@ -32,4 +32,5 @@ export const profile = {
   phone: '+358 45 275 6660',
   linkedin: 'https://www.linkedin.com/in/oksana-kozhan/',
   cv: '/Oksana_Kozhan_CV.pdf',
+  github: 'https://github.com/Siania',
 };

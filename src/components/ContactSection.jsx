@@ -13,7 +13,7 @@ export default function ContactSection({ asPage = false }) {
       <section id="contact" ref={ref} className={isVisible ? 'visible' : ''}>
         <div className="reveal reveal-header">
           <h2 className="section-title">Contact</h2>
-          <p className="section-subtitle">Marketing, partnerships and campaigns — let’s talk</p>
+          <p className="section-subtitle">Partnerships and business development. Let’s talk.</p>
           <p style={{ fontSize: 14, color: 'var(--text-muted)', marginTop: 4 }}>{profile.location}</p>
         </div>
 
@@ -38,6 +38,9 @@ export default function ContactSection({ asPage = false }) {
           </a>
           <a href="https://www.linkedin.com/in/oksana-kozhan/" target="_blank" rel="noopener noreferrer" onClick={() => track('contact_click', { type: 'linkedin' })} className="glass pill tag-chip" style={{ padding: '12px 20px', textDecoration: 'none', color: 'inherit' }}>
             LinkedIn
+          </a>
+          <a href={profile.github} target="_blank" rel="noopener noreferrer" onClick={() => track('contact_click', { type: 'github' })} className="glass pill tag-chip" style={{ padding: '12px 20px', textDecoration: 'none', color: 'inherit' }}>
+            GitHub
           </a>
           <a href={profile.cv} download onClick={() => track('cv_download', { from: 'contact' })} className="glass pill tag-chip" style={{ padding: '12px 20px', textDecoration: 'none', color: 'inherit' }}>
             Download CV (PDF)
