@@ -4,11 +4,12 @@ import { useContactModal } from '../context/ContactModalContext';
 import GlassDivider from './GlassDivider';
 import SectionCertifications from './CertificationsSection';
 
-// Figures still to be confirmed by Oksana; a result line renders only once its value is filled in.
+// Figures from Oksana's partner hub KPI snapshot, 2 Dec 2026. Own book only; no euro amounts or partner names.
 const pendingResults = [
-  { label: 'partners managed', value: null },
-  { label: 'new partner registrations per month', value: null },
-  { label: 'revenue or partner growth', value: null },
+  { label: 'Book of 160+ affiliate partners', value: true },
+  { label: 'Partner revenue in my book up 2.6x, Q4 2026 to date vs Q3', value: true },
+  { label: 'First-sale rate of my new partners 16% vs 11% team average since June 2026', value: true },
+  { label: '16 partners made their first sale in the last 90 days; 11 of 12 established sellers kept selling', value: true },
 ];
 
 const currentRole = {
@@ -17,13 +18,13 @@ const currentRole = {
   org: 'ATAS',
   period: '2026 – Present',
   content: [
+    ...pendingResults.filter((r) => r.value).map((r) => r.label),
     'Lead strategy for incoming affiliate partners, from application review and vetting to onboarding, so approved partners start sending traffic without back-and-forth',
     'Negotiate CPA, revenue share and hybrid terms partner by partner, moving top performers to better terms when their numbers justify it',
     'Run traffic quality and fraud checks, catching risky partners at onboarding instead of at payout',
     'Automated per-partner reporting with Claude Code, replacing manual weekly reports and freeing time for partner strategy',
     'Built the partnership management hub I run the program from daily: data pipeline, KPI dashboard, partner prioritisation, mention monitoring and a built-in Claude assistant',
     'Work with partners worldwide in English, Ukrainian and Russian',
-    ...pendingResults.filter((r) => r.value).map((r) => `${r.value} ${r.label}`),
   ],
   tags: ['Partner Strategy', 'Affiliate Program', 'Deal Structuring', 'Performance Analytics', 'AI Reporting'],
 };

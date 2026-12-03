@@ -99,14 +99,14 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
         </a>
       </div>
 
-      {/* Stats row: figures from Meta Business Suite, 20 May 2024 – 22 Mar 2025 */}
+      {/* Stats row: partner figures from Oksana's hub KPI snapshot (2 Dec 2026); €100,000+ confirmed by Oksana */}
       <div
         className="reveal"
         style={{ display: 'flex', gap: 24, marginTop: 64, flexWrap: 'wrap', justifyContent: 'center' }}
       >
         {[
-          { value: '1.9M', label: 'Facebook views driven' },
-          { value: '+57%', label: 'Facebook reach, year on year' },
+          { value: '160+', label: 'Affiliate partners in my book' },
+          { value: '2.6x', label: 'Partner revenue, Q4 vs Q3 2026' },
           { value: '€100,000+', label: 'Raised in one campaign, with MTV3' },
           { value: String(languages.length), label: 'Working languages' },
         ].map((stat) => (
