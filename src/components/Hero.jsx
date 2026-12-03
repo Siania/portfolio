@@ -106,7 +106,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
       >
         {[
           { value: '160+', label: 'Affiliate partners in my book' },
-          { value: '2.6x', label: 'Partner revenue, Q4 vs Q3 2026' },
+          { value: '+160%', label: 'Partner revenue Q4 vs Q3, best on the team' },
           { value: '€100,000+', label: 'Raised in one campaign, with MTV3' },
           { value: String(languages.length), label: 'Working languages' },
         ].map((stat) => (
