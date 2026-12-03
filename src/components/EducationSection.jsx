@@ -3,17 +3,17 @@ import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
 import GlassDivider from './GlassDivider';
 
 const education = [
-  { name: 'Ivan Franko National University of Lviv', degree: 'Bachelor of Law (LL.B.)', period: '2018–2023', slug: 'ivan-franko' },
-  { name: 'University of Turku', degree: 'Exchange, Law', period: '2022', slug: 'university-of-turku' },
-  { name: 'Metropolia University of Applied Sciences', degree: 'BBA, European Business Administration', period: '2024–Current', slug: 'metropolia' },
-  { name: 'Rennes School of Business', degree: 'Digital Marketing major (double-degree year)', period: '2026–2027', slug: 'rennes' },
-  { name: 'Aalto University Open University', degree: 'Business & Law courses', period: '2022–Current', slug: 'aalto' },
+  { name: 'Rennes School of Business', degree: 'Double-Degree Bachelor, Digital Marketing specialisation (with Metropolia)', period: 'Sep 2026 – Apr 2027', slug: 'rennes' },
+  { name: 'Metropolia University of Applied Sciences', degree: 'Degree Programme in European Business Administration (in progress)', period: '2024 – present', slug: 'metropolia' },
+  { name: 'Aalto University Open University', degree: 'Open university studies: business and law courses', period: '2024 – present', slug: 'aalto' },
+  { name: 'Ivan Franko National University of Lviv', degree: "Bachelor's Degree in Law (diploma, June 2023)", period: '2018 – 2023', slug: 'ivan-franko' },
+  { name: 'University of Turku', degree: 'Exchange student, Faculty of Law', period: 'Autumn 2022', slug: 'university-of-turku' },
 ];
 
 const academic = [
-  { title: 'Market Entry Strategy — Rhode Skin into Finland', desc: 'Marketing plan for a US beauty brand entering Finland: competitor analysis, target segments, digital tactics.' },
-  { title: 'Sustainability Strategy — Nova Post', desc: 'ESG framework aligned with EU sustainability standards.' },
-  { title: 'Applied Project — Visiontech Solutions', desc: 'Business process improvements for multinational operations.' },
+  { title: 'Market Entry Strategy: Rhode Skin into Finland', desc: 'Marketing plan for a US beauty brand entering Finland: competitor analysis, target segments, digital tactics.' },
+  { title: 'Sustainability Strategy: Nova Post', desc: 'ESG framework aligned with EU sustainability standards.' },
+  { title: 'Applied Project: Visiontech Solutions', desc: 'Business process improvements for multinational operations.' },
 ];
 
 export default function EducationSection() {

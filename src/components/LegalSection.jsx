@@ -1,5 +1,6 @@
 import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
 import GlassDivider from './GlassDivider';
+import SectionCertifications from './CertificationsSection';
 
 const cards = [
   {
@@ -168,6 +169,7 @@ export default function LegalSection({ asPage = false }) {
             </a>
           ))}
         </div>
+        <SectionCertifications area="legal" accent="var(--accent-legal)" />
       </section>
     </>
   );

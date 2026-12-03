@@ -3,6 +3,7 @@ import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
 import { useContactModal } from '../context/ContactModalContext';
 import GlassDivider from './GlassDivider';
 import { uysRole, uysMetrics, uysPendingMetrics, uysBullets, uysEvents, uysPartners, uysProof } from '../data/uys';
+import SectionCertifications from './CertificationsSection';
 
 const marketingTypes = {
   posterDesign: {
@@ -191,6 +192,7 @@ export default function MarketingSection({ asPage = false }) {
             <p style={{ fontSize: 13, color: 'var(--accent-marketing)', marginTop: 4 }}>Got a project? Let's connect →</p>
           </div>
         </div>
+        <SectionCertifications area="marketing" accent="var(--accent-marketing)" />
       </section>
     </>
   );

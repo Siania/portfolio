@@ -1,5 +1,6 @@
 import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
 import GlassDivider from './GlassDivider';
+import SectionCertifications from './CertificationsSection';
 
 const useCases = [
   { title: 'Partner reporting', desc: 'Performance exports turned into per-partner summaries automatically.' },
@@ -11,14 +12,6 @@ const useCases = [
 ];
 
 const principles = ['Automate the real bottleneck', 'Human review before anything ships', 'Data kept inside sanctioned tools', 'Measured in hours returned'];
-
-const credentials = [
-  { name: 'Claude Code in Action', issuer: 'Anthropic Education', year: 'Jun 2026', link: 'https://verify.skilljar.com/c/u9tvqzam8coc' },
-  { name: 'AI and Digital Transformation in Government', issuer: 'Saïd Business School, Oxford', year: '2026', link: 'https://certify.sbs.ox.ac.uk/1455bbec-b60d-4933-97ca-aa49db77a990' },
-  { name: 'AI, Justice, and the Rule of Law', issuer: 'Saïd Business School, Oxford', year: 'May 2026', link: '/certificates/ai-justice-rule-of-law.pdf' },
-  { name: 'Forward', issuer: 'McKinsey.org', year: 'Jun 2026', link: '/certificates/mckinsey-forward.pdf' },
-  { name: 'What is design thinking?', issuer: 'IBM SkillsBuild', year: '2026', link: 'https://skills.yourlearning.ibm.com/certificate/share/e0c94b9605ewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICI4ODIxMjg3UkVHIiwKICAib2JqZWN0SWQiIDogIkFMTS1DT1VSU0VfNDA2NzU1NiIKfQbe95d154cb-10' },
-];
 
 const stack = ['Claude', 'Claude Code', 'ChatGPT', 'Google Analytics 4', 'Meta Business Suite', 'Notion', 'Microsoft 365'];
 
@@ -68,27 +61,6 @@ export default function AISection({ asPage = false }) {
           </div>
 
           <h3 style={{ fontFamily: 'var(--font-accent)', fontSize: 20, fontWeight: 600, letterSpacing: '0.05em', marginBottom: 16 }}>
-            AI Credentials
-          </h3>
-          <div className="grid-2up" style={{ marginBottom: 32 }}>
-            {credentials.map((c) => (
-              <a
-                key={c.name}
-                href={c.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="glass-deep section-ai reveal"
-                style={{ padding: 20, borderRadius: 16, textDecoration: 'none', color: 'inherit', display: 'block' }}
-              >
-                <h4 style={{ fontFamily: 'var(--font-accent)', fontSize: 15, fontWeight: 600, letterSpacing: '0.03em', marginBottom: 6 }}>{c.name}</h4>
-                <p style={{ fontSize: 13, color: 'var(--text-secondary)', marginBottom: 8 }}>{c.issuer}</p>
-                <span className="tag-chip" style={{ borderColor: `color-mix(in srgb, ${accent} 50%, transparent)` }}>{c.year}</span>
-                <p style={{ fontSize: 13, color: accent, marginTop: 10 }}>Verify →</p>
-              </a>
-            ))}
-          </div>
-
-          <h3 style={{ fontFamily: 'var(--font-accent)', fontSize: 20, fontWeight: 600, letterSpacing: '0.05em', marginBottom: 16 }}>
             Stack
           </h3>
           <div className="glass reveal" style={{ padding: 24, borderRadius: 16 }}>
@@ -99,6 +71,7 @@ export default function AISection({ asPage = false }) {
             </div>
           </div>
         </div>
+        <SectionCertifications area="ai" accent="var(--accent-ai)" />
       </section>
     </>
   );

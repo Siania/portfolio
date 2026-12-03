@@ -24,15 +24,15 @@ export default function About() {
       >
         <div>
           <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 16, fontSize: 15, textAlign: 'right' }}>
-            I plan and run marketing that people actually respond to. As Marketing Coordinator at the Ukrainian
-            Association in Finland I led social media, design and promotion for every event and campaign for a full
-            year: Facebook reach grew 57% and Instagram reach more than fivefold, and campaigns with partners raised
-            over €100,000.
+            I build partnerships that pay off for both sides. At ATAS, a trading software company, I lead strategy
+            for incoming affiliate partners: vetting, onboarding, CPA, revenue share and hybrid terms, performance
+            reviews, and reporting I automate with AI.
           </p>
           <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 16, fontSize: 15, textAlign: 'right' }}>
-            Today I run partner strategy for incoming affiliates at ATAS, a trading software company: deal terms,
-            onboarding, performance reviews and reporting I automate with AI. A law degree with privacy and GDPR
-            practice means I build campaigns and partner programs that stay compliant.
+            Before that I ran marketing for the Ukrainian Association in Finland for a full year, working with
+            partners such as the City of Helsinki and the Embassy of Ukraine: campaigns with partners raised over
+            €100,000, and Facebook reach grew 57%. A law degree with privacy and GDPR practice means the deals I
+            shape stay compliant.
           </p>
           <p style={{ color: 'var(--text-muted)', lineHeight: 1.8, marginBottom: 0, fontSize: 14, textAlign: 'right' }}>
             {profile.location} · {languages.map((l) => `${l.name} (${l.level.toLowerCase()})`).join(', ')}

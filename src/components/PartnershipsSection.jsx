@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
 import { useContactModal } from '../context/ContactModalContext';
 import GlassDivider from './GlassDivider';
+import SectionCertifications from './CertificationsSection';
 
 // Figures still to be confirmed by Oksana; a result line renders only once its value is filled in.
 const pendingResults = [
@@ -34,7 +35,7 @@ const lifecycle = [
 ];
 
 const dealModels = [
-  { name: 'CPA', desc: 'Predictable acquisition cost — ideal for testing new partners.' },
+  { name: 'CPA', desc: 'Predictable acquisition cost, ideal for testing new partners.' },
   { name: 'Revenue Share', desc: 'Long-term alignment; rewards player quality over volume.' },
   { name: 'Hybrid', desc: 'Covers partner upfront cost while keeping retention shared.' },
   { name: 'Flat / Tenancy', desc: 'Premium placement, measured against the traffic it delivers.' },
@@ -59,8 +60,8 @@ export default function PartnershipsSection({ asPage = false }) {
       <section id="partnerships" ref={ref} className={isVisible ? 'visible' : ''}>
         <div className="reveal reveal-header">
           <div className="accent-line" style={{ background: accent }} />
-          <h2 className="section-title">Partner & Affiliate Growth</h2>
-          <p className="section-subtitle">Affiliate Programs · Partner Success · Performance Analytics</p>
+          <h2 className="section-title">Business Development & Partnerships</h2>
+          <p className="section-subtitle">Partner Strategy · Deal Structuring · Partner Growth</p>
         </div>
 
         <div style={{ maxWidth: 900, margin: '0 auto' }}>
@@ -138,7 +139,7 @@ export default function PartnershipsSection({ asPage = false }) {
               Compliance Built In
             </h3>
             <p style={{ fontSize: 15, color: 'var(--text-secondary)', lineHeight: 1.75, marginBottom: 14 }}>
-              An LL.B. and privacy-law practice behind every partner decision — risk caught at onboarding, not at audit.
+              A law degree and privacy-law practice behind every partner decision: risk caught at onboarding, not at audit.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
               {['GDPR', 'Responsible Advertising', 'Licensing & Geo', 'Contracts & DPAs'].map((tag) => (
@@ -164,10 +165,11 @@ export default function PartnershipsSection({ asPage = false }) {
               margin: '0 auto',
             }}
           >
-            <p style={{ fontSize: 15, color: 'var(--text-primary)', fontWeight: 600 }}>Hiring for affiliate or partner growth?</p>
+            <p style={{ fontSize: 15, color: 'var(--text-primary)', fontWeight: 600 }}>Hiring for business development or partnerships?</p>
             <p style={{ fontSize: 13, color: accent, marginTop: 6 }}>Let&rsquo;s talk →</p>
           </div>
         </div>
+        <SectionCertifications area="partnerships" accent="var(--accent-partners)" />
       </section>
     </>
   );

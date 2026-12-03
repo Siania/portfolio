@@ -2,15 +2,18 @@
  * Course data extracted from transcripts:
  * - Kozhan_UTU_ToR.pdf (University of Turku)
  * - opintosuoritusote_2025-07-21.pdf (Metropolia UAS)
- * - Suoritusote (Aalto Open University)
+ * - Transcript_102276020 (Aalto Open University, 16 Jan 2026)
+ * - opintosuoritusote_2026-04-17.pdf (Metropolia UAS)
+ * - Bachelor's Diploma B23 No 133720 (Ivan Franko, June 2023)
+ * - Rennes SB letter of acceptance (Double-Degree Bachelor, Digital Marketing BIM3)
  */
 
 export const coursesByInstitution = {
   'ivan-franko': {
     name: 'Ivan Franko National University of Lviv',
     period: '2018–2023',
-    programme: 'Bachelor of Law',
-    description: 'Law degree with comprehensive studies in civil, criminal, and international law.',
+    programme: "Bachelor's Degree in Law",
+    description: 'Bachelor\'s Diploma (June 2023): educational programme Law, field of study Law. Law degree with comprehensive studies in civil, criminal, and international law.',
     courses: [
       { slug: 'analytical-economy', name: 'Analytical Economy', credits: 3, grade: 'C', gradeDesc: 'Good' },
       { slug: 'foreign-language', name: 'Foreign Language', credits: 14, grade: 'C', gradeDesc: 'Good' },
@@ -91,8 +94,8 @@ export const coursesByInstitution = {
   },
   metropolia: {
     name: 'Metropolia University of Applied Sciences',
-    period: '2024–2028',
-    programme: 'Degree Programme in European Business Administration',
+    period: '2024 – present',
+    programme: 'Degree Programme in European Business Administration (210 ECTS, in progress)',
     courses: [
       { slug: 'gateway-business-studies', name: 'Gateway to Business Studies', nameFi: 'Orientaatio liiketalouden opintoihin', credits: 5, grade: '4', date: '28.01.2025' },
       { slug: 'it-tools', name: 'IT Tools', nameFi: 'IT-työvälineet', credits: 5, grade: '4', date: '20.12.2024' },
@@ -105,14 +108,23 @@ export const coursesByInstitution = {
       { slug: 'marketing', name: 'Marketing', nameFi: 'Markkinointi', credits: 5, grade: '4', date: '29.05.2025' },
       { slug: 'finnish-2', name: 'Finnish 2 (A2.1)', nameFi: 'Suomi 2 (A2.1)', credits: 5, grade: '5', date: '17.12.2024' },
       { slug: 'finnish-3', name: 'Finnish 3 (A2.1-A2.2)', nameFi: 'Suomi 3 (A2.1-A2.2)', credits: 5, grade: '4', date: '14.05.2025' },
+      { slug: 'business-law', name: 'Business Law', nameFi: 'Yritysjuridiikka', credits: 5, grade: 'Credited', date: '01.09.2025', note: 'Credit transfer from Ivan Franko National University of Lviv' },
+      { slug: 'marketing-facebook-instagram', name: 'Marketing on Facebook and Instagram', nameFi: 'Markkinointi Facebookissa ja Instagramissa', credits: 5, grade: '4', date: '12.09.2025' },
+      { slug: 'current-issues-economics', name: 'Current Issues in Economics', nameFi: 'Kansantalouden ajankohtaiset kysymykset', credits: 5, grade: '4', date: '17.11.2025' },
+      { slug: 'quantitative-research-methods', name: 'Quantitative Research Methods', nameFi: 'Kvantitatiiviset tutkimusmenetelmät', credits: 5, grade: '4', date: '11.12.2025' },
+      { slug: 'corporate-finance', name: 'Corporate Finance', nameFi: 'Yritysrahoitus', credits: 5, grade: '5', date: '12.12.2025' },
+      { slug: 'multidisciplinary-innovation-project', name: 'Multidisciplinary Innovation Project', nameFi: 'Monialainen innovaatioprojekti', credits: 10, grade: '5', date: '09.01.2026' },
       { slug: 'market-entry-strategies-metropolia', name: 'Market Entry Strategies for Entrepreneurial Business', code: '25E52000', credits: 6, grade: '4', date: '12.03.2025', note: 'Aalto University' },
       { slug: 'leadership-in-action-metropolia', name: 'Leadership in Action', credits: 6, grade: '4', date: '12.03.2025', note: 'Aalto University' },
     ],
   },
   aalto: {
     name: 'Aalto University Open University',
-    period: '2024',
+    period: '2024 – present',
+    programme: 'Open university studies',
     courses: [
+      { slug: 'data-protection', name: 'Data Protection', code: 'ABL-E2606', credits: 6, grade: '5', date: '10.12.2025' },
+      { slug: 'european-international-tax-law', name: 'European and International Tax Law', code: '32E29000', credits: 6, grade: '5', date: '13.10.2025' },
       { slug: 'entrepreneurship-innovation-management', name: 'Entrepreneurship and Innovation Management', code: '25C00200', credits: 3, grade: '5', date: '21.04.2024' },
       { slug: 'leadership-in-action', name: 'Leadership in Action', code: 'MNGT-C1008', credits: 6, grade: '4', date: '19.04.2024' },
       { slug: 'market-entry-strategies', name: 'Market Entry Strategies for Entrepreneurial Business', code: '25E52000', credits: 6, grade: '4', date: '15.04.2024' },
@@ -122,8 +134,8 @@ export const coursesByInstitution = {
   rennes: {
     name: 'Rennes School of Business',
     period: 'Sep 2026 – Apr 2027',
-    programme: 'Bachelor in Management — Digital Marketing major',
-    description: 'Double-degree year in France through Metropolia, with a major in digital marketing.',
+    programme: 'Double-Degree Bachelor, Digital Marketing specialisation',
+    description: 'Full academic year in France as a double-degree student from Metropolia, specialising in digital marketing.',
   },
 };
 
@@ -150,7 +162,7 @@ export const institutionSummaries = {
   'ivan-franko': {
     slug: 'ivan-franko',
     name: 'Ivan Franko National University of Lviv',
-    degree: 'Bachelor of Law',
+    degree: "Bachelor's Degree in Law",
     period: '2018–2023',
     shortName: 'Ivan Franko, Lviv',
     description: 'Law degree with comprehensive studies in civil, criminal, and international law.',
@@ -161,9 +173,9 @@ export const institutionSummaries = {
   rennes: {
     slug: 'rennes',
     name: 'Rennes School of Business',
-    degree: 'Bachelor in Management — Digital Marketing major',
+    degree: 'Double-Degree Bachelor, Digital Marketing specialisation',
     period: 'Sep 2026 – Apr 2027',
     shortName: 'Rennes School of Business',
-    description: 'Double-degree year in France through Metropolia, with a major in digital marketing.',
+    description: 'Full academic year in France as a double-degree student from Metropolia, specialising in digital marketing.',
   },
 };

@@ -9,7 +9,7 @@ import HomePage from './pages/HomePage';
 import ProjectPage from './pages/ProjectPage';
 import EducationPage from './pages/EducationPage';
 
-const sectionRoutes = ['about', 'marketing', 'partnerships', 'events', 'certifications', 'ai', 'legal', 'education', 'contact'];
+const sectionRoutes = ['about', 'partnerships', 'marketing', 'events', 'ai', 'legal', 'education', 'contact'];
 
 function App() {
   return (
@@ -29,6 +29,7 @@ function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/projects/fundraising" element={<Navigate to={{ pathname: '/', hash: 'marketing' }} replace />} />
+          <Route path="/certifications" element={<Navigate to={{ pathname: '/', hash: 'partnerships' }} replace />} />
           <Route path="/projects/:slug" element={<ProjectPage />} />
           <Route path="/education/:slug" element={<EducationPage />} />
           {sectionRoutes.map((section) => (

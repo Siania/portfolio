@@ -71,8 +71,8 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
           marginBottom: 12,
         }}
       >
-        Marketing, partner growth and campaigns across {languages.length} languages — backed by a law degree in
-        privacy &amp; compliance.
+        Partner strategy, deal terms and partner growth across {languages.length} languages, backed by marketing
+        results and a law degree.
       </p>
 
       <p className="reveal" style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 28 }}>
@@ -83,7 +83,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
         className="reveal"
         style={{ display: 'flex', gap: 12, flexWrap: 'wrap', justifyContent: 'center', marginBottom: 40 }}
       >
-        {['Performance Marketing', 'Partner & Affiliate Growth', 'Social Media & Content', 'Influencer & UGC', 'Analytics'].map((tag) => (
+        {['Business Development', 'Partnerships', 'Deal Structuring', 'Partner Growth', 'Marketing'].map((tag) => (
           <span key={tag} className="glass pill tag-chip" style={{ padding: '8px 18px' }}>
             {tag}
           </span>

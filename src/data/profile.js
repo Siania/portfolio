@@ -11,7 +11,7 @@ export const languages = [
 
 export const profile = {
   name: 'Oksana Kozhan',
-  title: 'Performance & Partner Marketer',
+  title: 'Business Development & Partnerships',
   location: 'Based in Rennes, France · EU work-ready (Finland/France)',
   email: 'oksana.kozhan.fi@gmail.com',
   phone: '+358 45 275 6660',
