@@ -107,7 +107,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
         {[
           { value: '1.9M', label: 'Facebook views driven' },
           { value: '+57%', label: 'Facebook reach, year on year' },
-          { value: '€100,000+', label: 'Raised through campaigns & partners' },
+          { value: '€100,000+', label: 'Raised in one campaign, with MTV3' },
           { value: String(languages.length), label: 'Working languages' },
         ].map((stat) => (
           <div key={stat.label} className="glass glass-deep" style={{ padding: '20px 32px', borderRadius: 16 }}>
