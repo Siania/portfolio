@@ -9,6 +9,21 @@ export const languages = [
   { name: 'French', level: 'Learning' },
 ];
 
+// Organisations Oksana has partnered with (confirmed by Oksana, 2026-12-03).
+export const partners = [
+  'City of Helsinki',
+  'Ministry of Education and Culture',
+  "Prime Minister's Office",
+  'University of Helsinki',
+  'Embassy of Ukraine in Finland',
+  'Finnish Parliament',
+  'Konrad-Adenauer-Stiftung',
+  'Alfred Kordelin Foundation',
+  'Helsinki Book Fair',
+  'Ukrainian Institute',
+  'Helsinki Pride',
+];
+
 export const profile = {
   name: 'Oksana Kozhan',
   title: 'Business Development & Partnerships',
