@@ -2,9 +2,9 @@
  * Course data extracted from transcripts:
  * - Kozhan_UTU_ToR.pdf (University of Turku)
  * - opintosuoritusote_2025-07-21.pdf (Metropolia UAS)
- * - Transcript_102276020 (Aalto Open University, 16 Jan 2026)
+ * - Aalto Open University transcript (16 Jan 2026)
  * - opintosuoritusote_2026-04-17.pdf (Metropolia UAS)
- * - Bachelor's Diploma B23 No 133720 (Ivan Franko, June 2023)
+ * - Bachelor's Diploma (Ivan Franko, June 2023)
  * - Rennes SB letter of acceptance (Double-Degree Bachelor, Digital Marketing BIM3)
  */
 
