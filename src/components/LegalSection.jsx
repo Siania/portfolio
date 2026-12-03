@@ -15,16 +15,6 @@ const cards = [
     tags: ['GDPR', 'DPA Drafting', 'Privacy Law', 'US & UAE', 'Tech Regulation'],
   },
   {
-    title: 'Legal Consultant',
-    org: 'FinUA (Volunteer)',
-    period: 'Jun–Sep 2024',
-    content: [
-      'Facilitated Finnish–Ukrainian legal communication for incoming refugees',
-      'Documentation, case analysis, strategic problem-solving',
-    ],
-    tags: ['Pro Bono', 'Immigration', 'Legal Aid', 'Ukrainian'],
-  },
-  {
     title: 'Event & Content Manager',
     org: 'Association of Lawyers of Ukraine',
     period: 'Sep 2019 – Dec 2022',
@@ -33,16 +23,6 @@ const cards = [
       'Planned and delivered each event end to end: agenda, speakers, logistics, follow-up',
     ],
     tags: ['Legal Events', 'Content Strategy', 'Project Management'],
-  },
-  {
-    title: 'Lawyer Assistant',
-    org: 'Petryk I.Y., Ukraine',
-    period: '2019 – 2022',
-    content: [
-      'Conducted client consultations and assisted with legal documentation',
-      'Analyzed cases and provided strategic problem-solving recommendations',
-    ],
-    tags: ['Client Consultations', 'Legal Documentation', 'Case Analysis', 'Strategic Advisory'],
   },
 ];
 

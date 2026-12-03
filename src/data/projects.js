@@ -179,7 +179,6 @@ export const marketingProjects = {
 export const selectedProjectOrder = [
   'vpeb-music',
   'young-fashion-show',
-  'slush',
   'kamina-kerays',
   'helsingin-kirjamessut',
   'lawyers-association',

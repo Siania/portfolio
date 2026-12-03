@@ -137,28 +137,6 @@ export default function MarketingSection({ asPage = false }) {
             </div>
           </div>
 
-          {/* Poster Design — Designs showcase */}
-          <SubsectionHeader title={marketingTypes.posterDesign.title} subtitle={marketingTypes.posterDesign.subtitle} />
-          <div className="glass-deep section-marketing reveal" style={{ padding: 0, borderRadius: 16, marginBottom: 24, overflow: 'hidden' }}>
-            <img
-              src="/poster-designs.png"
-              alt="Poster design portfolio: Soldiers of Song, Ukrainian Film Days, Shchedryk concert, The Rainbow"
-              style={{ width: '100%', display: 'block' }}
-            />
-            <div style={{ padding: 24 }}>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 16 }}>
-                {marketingTypes.posterDesign.posters.map((p) => (
-                  <div key={p.name} style={{ fontSize: 14, color: 'var(--text-secondary)' }}>
-                    <strong style={{ color: 'var(--text-primary)', display: 'block', marginBottom: 4 }}>{p.name}</strong>
-                    <span style={{ color: 'var(--text-muted)' }}>{p.event}</span>
-                    <br />
-                    <span>{p.date} · {p.venue}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-
           <SubsectionHeader title="Tools" />
           <div className="glass reveal" style={{ padding: 24, borderRadius: 16, marginBottom: 32 }}>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, justifyContent: 'center' }}>
@@ -168,29 +146,6 @@ export default function MarketingSection({ asPage = false }) {
             </div>
           </div>
 
-          <p style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 16, textAlign: 'center' }}>Marketing Projects</p>
-          <div
-            role="button"
-            tabIndex={0}
-            onClick={openContactForm}
-            onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && openContactForm()}
-            className="glass reveal add-project-cta"
-            style={{
-              padding: 28,
-              borderRadius: 16,
-              border: '2px solid color-mix(in srgb, var(--accent-marketing) 50%, transparent)',
-              backgroundColor: 'color-mix(in srgb, var(--accent-marketing) 12%, transparent)',
-              textAlign: 'center',
-              cursor: 'pointer',
-              maxWidth: 260,
-              margin: '0 auto',
-              boxShadow: '0 8px 32px var(--glass-shadow-dark), 0 0 0 1px color-mix(in srgb, var(--accent-marketing) 15%, transparent)',
-            }}
-          >
-            <span style={{ fontSize: 28, color: 'var(--accent-marketing)', fontWeight: 700 }}>+</span>
-            <p style={{ fontSize: 15, color: 'var(--text-primary)', marginTop: 8, fontWeight: 600 }}>Add Marketing Project</p>
-            <p style={{ fontSize: 13, color: 'var(--accent-marketing)', marginTop: 4 }}>Got a project? Let's connect →</p>
-          </div>
         </div>
         <SectionCertifications area="marketing" accent="var(--accent-marketing)" />
       </section>

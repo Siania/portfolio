@@ -10,11 +10,6 @@ const education = [
   { name: 'University of Turku', degree: 'Exchange semester, Faculty of Law', period: 'Autumn 2022', slug: 'university-of-turku' },
 ];
 
-const academic = [
-  { title: 'Market Entry Strategy: Rhode Skin into Finland', desc: 'Marketing plan for a US beauty brand entering Finland: competitor analysis, target segments, digital tactics.' },
-  { title: 'Sustainability Strategy: Nova Post', desc: 'ESG framework aligned with EU sustainability standards.' },
-  { title: 'Applied Project: Visiontech Solutions', desc: 'Business process improvements for multinational operations.' },
-];
 
 export default function EducationSection() {
   const [ref, isVisible] = useRevealOnScroll();
@@ -41,15 +36,6 @@ export default function EducationSection() {
               </span>
               <span style={{ fontSize: 13, color: 'var(--text-muted)', whiteSpace: 'nowrap' }}>{edu.period}</span>
             </Link>
-          ))}
-          <h3 style={{ fontFamily: 'var(--font-accent)', fontSize: 16, fontWeight: 600, letterSpacing: '0.05em', margin: '28px 0 12px' }}>
-            Academic projects
-          </h3>
-          {academic.map((item) => (
-            <div key={item.title} className="glass reveal" style={{ padding: '14px 24px', borderRadius: 12, marginBottom: 10 }}>
-              <strong style={{ display: 'block', fontSize: 15 }}>{item.title}</strong>
-              <span style={{ fontSize: 14, color: 'var(--text-secondary)' }}>{item.desc}</span>
-            </div>
           ))}
         </div>
       </section>
