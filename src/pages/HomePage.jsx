@@ -38,9 +38,9 @@ export default function HomePage() {
       <Hero onCtaClick={() => scrollToSection('about')} ctaText="Explore My Work ↓" />
       <About />
       <PartnershipsSection asPage={false} />
+      <AISection asPage={false} />
       <MarketingSection asPage={false} />
       <EventsSection asPage={false} />
-      <AISection asPage={false} />
       <LegalSection asPage={false} />
       <EducationSection />
       <ContactSection asPage={false} />

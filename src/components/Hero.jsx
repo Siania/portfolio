@@ -17,6 +17,7 @@ const ctaStyle = {
 };
 
 export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
+  const workingLanguages = languages.filter((l) => l.level !== 'Learning').length;
   const [ref, isVisible] = useRevealOnScroll({ threshold: 0.2 });
 
   return (
@@ -71,7 +72,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
           marginBottom: 12,
         }}
       >
-        Partner strategy, deal terms and partner growth across {languages.length} languages, backed by marketing
+        Partner strategy, deal terms and partner growth across {workingLanguages} languages, backed by marketing
         results and a law degree.
       </p>
 
@@ -105,10 +106,10 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
         style={{ display: 'flex', gap: 24, marginTop: 64, flexWrap: 'wrap', justifyContent: 'center' }}
       >
         {[
-          { value: '160+', label: 'Affiliate partners in my book' },
-          { value: '+160%', label: 'Partner revenue Q4 vs Q3, best on the team' },
+          { value: '+160%', label: 'Partner revenue, Q4 to date vs Q3 · #1 of 4 managers' },
+          { value: '16%', label: 'First-sale rate of new partners (team avg 11%)' },
           { value: '€100,000+', label: 'Raised in one campaign, with MTV3' },
-          { value: String(languages.length), label: 'Working languages' },
+          { value: String(workingLanguages), label: 'Working languages' },
         ].map((stat) => (
           <div key={stat.label} className="glass glass-deep" style={{ padding: '20px 32px', borderRadius: 16 }}>
             <div style={{ fontFamily: 'var(--font-numbers)', fontSize: '2rem', fontWeight: 600, letterSpacing: '0.06em', marginBottom: 6 }}>
@@ -124,7 +125,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
       {/* Partners: headline proof for the business development positioning */}
       <div className="reveal glass glass-deep" style={{ marginTop: 32, padding: '24px 28px', borderRadius: 16, maxWidth: 900 }}>
         <div style={{ fontFamily: 'var(--font-accent)', fontSize: 12, fontWeight: 600, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--text-secondary)', marginBottom: 14 }}>
-          Partners I&rsquo;ve worked with
+          Partners on campaigns and events I ran · Ukrainian Association in Finland, 2024–2025
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center' }}>
           {partners.map((p) => (

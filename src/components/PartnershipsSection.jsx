@@ -7,16 +7,16 @@ import SectionCertifications from './CertificationsSection';
 // Figures from Oksana's partner hub KPI snapshot, 2 Dec 2026. Own book only; no euro amounts or partner names.
 const pendingResults = [
   { label: 'Book of 160+ affiliate partners', value: true },
-  { label: 'Partner revenue in my book up 160%, Q4 2026 to date vs Q3: the highest growth on the team', value: true },
+  { label: 'Partner revenue in my book up 160%, Q4 2026 to date vs Q3: the highest growth of 4 managers', value: true },
   { label: 'First-sale rate of my new partners 16%, the highest on the team (team average 11%) since June 2026', value: true },
-  { label: '16 partners made their first sale in the last 90 days; 11 of 12 established sellers kept selling', value: true },
+  { label: '16 partners made their first sale in the last 90 days; 11 of 12 partners who sold in Q3 sold again in Q4', value: true },
 ];
 
 const currentRole = {
   slug: 'atas',
   title: 'Partner Relations & Success Manager',
   org: 'ATAS',
-  period: '2026 – Present',
+  period: 'Feb 2026 – Present',
   content: [
     ...pendingResults.filter((r) => r.value).map((r) => r.label),
     'Lead strategy for incoming affiliate partners, from application review and vetting to onboarding, so approved partners start sending traffic without back-and-forth',

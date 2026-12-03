@@ -32,7 +32,7 @@ export const uysBullets = [
   'Planned and ran targeted Meta ad campaigns and an optimised posting schedule that drove 1.9M Facebook views and 12.4K link clicks across Facebook and Instagram',
   'Created and ran influencer and UGC collaborations, building a network of micro-influencers, creators and artists in the Finnish market',
   'Designed posters, campaign visuals and event materials across the II Ukraine Season festival, including Ukrainian Film Days at Cinema Orion and the Shchedryk concert at Helsinki Cathedral',
-  'Created and ran a fundraising campaign that raised over €100,000: a collaboration with MTV3, ads and newspaper, all made by me',
+  'Created and ran a fundraising campaign with MTV3 (ads and newspaper) that raised over €100,000',
   'Planned and ran the Kamiina Keräys stove campaign, which raised €43,367 and funded 260 stoves',
   'Co-organised the Nordic Ukraine Advocacy Summit (June 2024) with the Nordic Ukraine Forum, including a lecture by a Member of Parliament at the Finnish Parliament',
   'Kept the WordPress website up to date for every event and campaign',

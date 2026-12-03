@@ -30,8 +30,8 @@ export default function About() {
           </p>
           <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 16, fontSize: 15, textAlign: 'right' }}>
             Before that I ran marketing for the Ukrainian Association in Finland for a full year, working with
-            partners such as the City of Helsinki and the Embassy of Ukraine. One fundraising campaign I created and ran,
-            in collaboration with MTV3, with ads and newspaper, raised over €100,000. A law degree with privacy and GDPR practice means the deals I
+            partners such as the City of Helsinki and the Embassy of Ukraine. I created and ran a fundraising campaign
+            with MTV3 (ads and newspaper) that raised over €100,000. A law degree with privacy and GDPR practice means the deals I
             shape stay compliant.
           </p>
           <p style={{ color: 'var(--text-muted)', lineHeight: 1.8, marginBottom: 0, fontSize: 14, textAlign: 'right' }}>
