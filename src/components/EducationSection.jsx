@@ -7,7 +7,7 @@ const education = [
   { name: 'Metropolia University of Applied Sciences', degree: 'Degree Programme in European Business Administration (in progress)', period: '2024 – present', slug: 'metropolia' },
   { name: 'Aalto University Open University', degree: 'Open university studies: business and law courses', period: '2024 – present', slug: 'aalto' },
   { name: 'Ivan Franko National University of Lviv', degree: "Bachelor's Degree in Law (diploma, June 2023)", period: '2018 – 2023', slug: 'ivan-franko' },
-  { name: 'University of Turku', degree: 'Exchange student, Faculty of Law', period: 'Autumn 2022', slug: 'university-of-turku' },
+  { name: 'University of Turku', degree: 'Exchange semester, Faculty of Law', period: 'Autumn 2022', slug: 'university-of-turku' },
 ];
 
 const academic = [

@@ -82,7 +82,7 @@ export const coursesByInstitution = {
     name: 'University of Turku',
     period: 'Autumn 2022',
     faculty: 'Faculty of Law',
-    programme: 'Exchange student',
+    programme: 'Exchange semester (Faculty of Law)',
     courses: [
       { slug: 'legal-aspects-acting-online', name: 'Legal Aspects of Acting Online', code: 'OTMV2029', credits: 5, grade: '5', date: '19.10.2022' },
       { slug: 'international-law', name: 'International Law', code: 'ONOM1007', credits: 6, grade: '1', date: '01.10.2022' },
