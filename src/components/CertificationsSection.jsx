@@ -15,7 +15,8 @@ export default function SectionCertifications({ area, accent = 'var(--accent-neu
           const body = (
             <>
               <h4 style={{ fontFamily: 'var(--font-accent)', fontSize: 15, fontWeight: 600, letterSpacing: '0.03em', marginBottom: 6 }}>{cert.name}</h4>
-              <p style={{ fontSize: 14, color: 'var(--text-secondary)', marginBottom: 10 }}>{cert.institution}</p>
+              <p style={{ fontSize: 14, color: 'var(--text-secondary)', marginBottom: cert.note ? 6 : 10 }}>{cert.institution}</p>
+              {cert.note && <p style={{ fontSize: 13, color: 'var(--text-muted)', lineHeight: 1.5, marginBottom: 10 }}>{cert.note}</p>}
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
                 {cert.year ? <span className="tag-chip" style={{ borderColor: `color-mix(in srgb, ${accent} 50%, transparent)` }}>{cert.year}</span> : <span />}
                 {cert.link && <span style={{ fontSize: 13, color: accent }}>View →</span>}
