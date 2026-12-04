@@ -34,6 +34,10 @@ export const eventProjects = {
     logo: '/projects/atas/logo.png',
     imageAlt: 'ATAS',
     content: [
+      'Book of 160+ affiliate partners',
+      'Partner revenue in my book up 160%, Q4 2026 to date vs Q3: the highest growth of 4 managers',
+      'First-sale rate of my new partners 16%, the highest on the team (team average 11%) since June 2026',
+      'Sixteen new partners made their first sale in the last 90 days; 11 of 12 partners who sold in Q3 sold again in Q4',
       'Lead strategy for incoming affiliate partners, from application review and vetting to onboarding, activation and account growth',
       'Build an individual plan per partner covering formats, platforms, materials and payout terms',
       'Negotiate CPA, revenue share and hybrid terms, moving top performers to better terms when their numbers justify it',

@@ -23,7 +23,7 @@ const currentRole = {
     'Negotiate CPA, revenue share and hybrid terms partner by partner, moving top performers to better terms when their numbers justify it',
     'Run traffic quality and fraud checks, catching risky partners at onboarding instead of at payout',
     'Automated per-partner reporting with Claude Code, replacing manual weekly reports and freeing time for partner strategy',
-    'Built the partnership management hub I run my partner book from daily: data pipeline, KPI dashboard, partner prioritisation and a built-in Claude assistant',
+    'Built the partnership management hub I run my partner book from daily: daily data refresh, KPI dashboard, partner prioritisation and a built-in Claude assistant',
     'Work with partners worldwide in English, Ukrainian and Russian',
   ],
   tags: ['Partner Strategy', 'Affiliate Program', 'Deal Structuring', 'Performance Analytics', 'AI Reporting'],

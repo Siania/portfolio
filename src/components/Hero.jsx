@@ -83,7 +83,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
         className="reveal"
         style={{ display: 'flex', gap: 12, flexWrap: 'wrap', justifyContent: 'center', marginBottom: 40 }}
       >
-        {['Business Development', 'Partnerships', 'Deal Structuring', 'Partner Growth', 'Marketing'].map((tag) => (
+        {['Business Development', 'Partnerships', 'Deal Structuring', 'Partner Growth', 'Sponsorship Deals'].map((tag) => (
           <span key={tag} className="glass pill tag-chip" style={{ padding: '8px 18px' }}>
             {tag}
           </span>
@@ -105,10 +105,10 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
         style={{ display: 'flex', gap: 24, marginTop: 64, flexWrap: 'wrap', justifyContent: 'center' }}
       >
         {[
+          { value: '160+', label: 'Affiliate partners in my book' },
           { value: '+160%', label: 'Partner revenue, Q4 to date vs Q3 · #1 of 4 managers' },
           { value: '16%', label: 'First-sale rate of new partners (team avg 11%)' },
           { value: '€100,000+', label: 'Raised in one campaign, with MTV3' },
-          { value: '160+', label: 'Affiliate partners in my book' },
         ].map((stat) => (
           <div key={stat.label} className="glass glass-deep" style={{ padding: '20px 32px', borderRadius: 16 }}>
             <div style={{ fontFamily: 'var(--font-numbers)', fontSize: '2rem', fontWeight: 600, letterSpacing: '0.06em', marginBottom: 6 }}>
