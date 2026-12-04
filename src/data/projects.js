@@ -92,8 +92,8 @@ export const eventProjects = {
   'vpeb-music': {
     slug: 'vpeb-music',
     summary: [
-      "Built VPEB Music's social presence from zero across Instagram, Facebook, LinkedIn, Threads and TikTok",
-      'Reached 623 accounts and 3.2K views in 30 days (14 Jun – 13 Jul 2025), then ran ads, sponsors and ticketing to show night',
+      "Built VPEB Music's social presence organically, from zero, across Instagram, Facebook, LinkedIn, Threads and TikTok",
+      'Reached 623 accounts and 3.2K views in 30 days (14 Jun – 13 Jul 2025) with no paid ads, then ran sponsors and ticketing to show night',
     ],
     title: 'Marketing Lead',
     org: 'VPEB Music',
@@ -108,14 +108,14 @@ export const eventProjects = {
     location: 'Helsinki',
     content: [
       'Helped bring the story and voice of the event to life',
-      'Managed all social media, advertising, and outreach efforts',
+      'Managed all social media and outreach, all organic with no paid ads',
       'Guided and worked with volunteer Ellen R. in bringing content to life',
       'Connected with people online and offline, inviting them into the nostalgic spirit of the show',
-      'Ran the marketing as a 4-month project: campaign timeline, sponsors, advertising, and ticketing',
+      'Ran the marketing as a 4-month project: campaign timeline, sponsors, organic promotion, and ticketing',
     ],
     testimonial: 'But more than the tasks themselves, this project reminded me of the magic of music marketing: it\'s not only about filling seats, but about creating a feeling before the first note is even played. Seeing the hall light up with people, friendship, and support was the best reward of all.',
     linkedIn: 'https://www.linkedin.com/feed/update/urn:li:activity:7371483077665083392/',
-    tags: ['Music Events', 'Ticketing', 'Sponsor Relations', 'Social Media', 'Event Marketing', 'Project Management'],
+    tags: ['Music Events', 'Ticketing', 'Sponsor Relations', 'Organic Social', 'Event Marketing', 'Project Management'],
   },
   'lawyers-association': {
     slug: 'lawyers-association',
