@@ -45,6 +45,7 @@ export const eventProjects = {
   'young-fashion-show': {
     slug: 'young-fashion-show',
     summary: [
+      'Signed 3 sponsors in 2 weeks: selected the partners and drafted the partnership contracts',
       'Coordinated partnerships with modeling schools, talent agencies, designers and brands for multi-city U.S. runway events',
     ],
     title: 'Business Assistant & Partnerships Coordinator',
@@ -54,12 +55,13 @@ export const eventProjects = {
     image: '/projects/young-fashion-show/banner.png',
     imageAlt: 'Young Fashion Show: Oksana Kozhan, Business Assistant & Partnerships Coordinator',
     content: [
+      'Signed 3 sponsors in 2 weeks: selected the partners, drafted the partnership contracts and closed the deals',
       'Business support and partnerships coordination at YFS, the global runway fashion tour for kids and teens ages 3–18',
       'Collaboration with modeling schools, talent agencies, designers, and brands across the U.S.',
       'Partner timelines and deliverables coordinated across multi-city runway events',
       'Support for large-scale fashion events in Miami, LA, Chicago, New York, and other cities',
     ],
-    tags: ['Partnerships', 'Fashion Events', 'Kids & Teens', 'Event Coordination', 'Business Development'],
+    tags: ['Partnerships', 'Sponsorship', 'Contracts', 'Fashion Events', 'Kids & Teens', 'Event Coordination', 'Business Development'],
   },
   'nordic-summit': {
     slug: 'nordic-summit',
