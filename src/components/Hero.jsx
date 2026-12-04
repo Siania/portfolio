@@ -108,7 +108,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
           { value: '160+', label: 'Affiliate partners in my book' },
           { value: '+160%', label: 'Partner revenue, Q4 to date vs Q3 · #1 of 4 managers' },
           { value: '16%', label: 'First-sale rate of new partners (team avg 11%)' },
-          { value: '€100,000+', label: 'Raised in one campaign, with MTV3' },
+          { value: '€100,000+', label: 'Raised in one campaign I ran (MTV3 media partner)' },
         ].map((stat) => (
           <div key={stat.label} className="glass glass-deep" style={{ padding: '20px 32px', borderRadius: 16 }}>
             <div style={{ fontFamily: 'var(--font-numbers)', fontSize: '2rem', fontWeight: 600, letterSpacing: '0.06em', marginBottom: 6 }}>

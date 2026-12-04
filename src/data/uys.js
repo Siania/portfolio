@@ -17,7 +17,7 @@ export const uysMetrics = [
   { value: '76K', label: 'Facebook interactions, +70% YoY' },
   { value: '93K', label: 'Instagram reach, +423% YoY' },
   { value: '12.4K', label: 'Link clicks (FB + IG)' },
-  { value: '€100K+', label: 'Raised in one campaign (MTV3 collaboration)' },
+  { value: '€100K+', label: 'Raised in one campaign I ran (MTV3 media partner)' },
 ];
 
 // Still to be filled by Oksana from Meta/Instagram insights; rendered only when set.
@@ -32,8 +32,8 @@ export const uysBullets = [
   'Planned and ran targeted Meta ad campaigns and an optimised posting schedule; over the same period the pages logged 1.9M Facebook views and 12.4K link clicks',
   'Created and ran influencer and UGC collaborations, building a network of micro-influencers, creators and artists in the Finnish market',
   'Designed posters, campaign visuals and event materials across the II Ukraine Season festival, including Ukrainian Film Days at Cinema Orion and the Shchedryk concert at Helsinki Cathedral',
-  'Created and ran a fundraising campaign with MTV3 (ads and newspaper) that raised over €100,000',
-  'Planned and ran the Kamiina Keräys stove campaign, which raised €43,367 and funded 260 stoves',
+  'Created and ran a fundraising campaign that raised over €100,000, with MTV3 as media partner showing it, plus ads and newspaper',
+  'Planned and ran the Kamiina Keräys stove campaign, including its visual design, which raised €43,367 and funded 260 stoves',
   'Co-organised the Nordic Ukraine Advocacy Summit (June 2024) with the Nordic Ukraine Forum, including a lecture by a Member of Parliament at the Finnish Parliament',
   'Kept the WordPress website up to date for every event and campaign',
 ];

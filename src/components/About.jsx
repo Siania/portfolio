@@ -31,7 +31,7 @@ export default function About() {
           <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 16, fontSize: 15, textAlign: 'right' }}>
             Before that I ran marketing for the Ukrainian Association in Finland for a full year, working with
             partners such as the City of Helsinki and the Embassy of Ukraine. I created and ran a fundraising campaign
-            with MTV3 (ads and newspaper) that raised over €100,000. I also hold a law degree and
+            that raised over €100,000, with MTV3 as media partner. I also hold a law degree and
             have worked on privacy and GDPR compliance.
           </p>
           <p style={{ color: 'var(--text-muted)', lineHeight: 1.8, marginBottom: 0, fontSize: 14, textAlign: 'right' }}>

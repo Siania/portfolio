@@ -49,7 +49,7 @@ export const eventProjects = {
   'young-fashion-show': {
     slug: 'young-fashion-show',
     summary: [
-      'Signed 3 sponsors in 2 weeks: selected the partners and drafted the partnership contracts',
+      'Sourced 3 sponsors in 2 weeks: selected the partners and drafted the partnership contracts',
       'Coordinated partnerships with modeling schools, talent agencies, designers and brands for multi-city U.S. runway events',
     ],
     title: 'Business Assistant & Partnerships Coordinator',
@@ -144,7 +144,7 @@ export const marketingProjects = {
   'kamina-kerays': {
     slug: 'kamina-kerays',
     summary: [
-      'Designed the Kamiina Keräys winter fundraising campaign for the Ukrainian Association in Finland, which raised €43,367 and funded 260 stoves',
+      'Planned and ran the Kamiina Keräys winter fundraising campaign for the Ukrainian Association in Finland, including its visual design; it raised €43,367 and funded 260 stoves',
     ],
     section: 'marketing',
     title: 'Campaign Design',
@@ -154,11 +154,11 @@ export const marketingProjects = {
     image: '/projects/kamina-kerays/campaign.png',
     imageAlt: 'Kamiina Keräys: stove fundraising campaign',
     content: [
-      'Designed the Kamiina Keräys (Stove Collection) fundraising campaign visual',
+      'Planned and ran the Kamiina Keräys (Stove Collection) fundraising campaign, including the campaign visual',
       'Wood-burning stove imagery with snowy backdrop: warmth and resilience theme',
       'MobilePay integration (27044), Ukrainalaisten yhdistys Suomessa branding with Ukrainian flag colors',
     ],
-    tags: ['Fundraising', 'Campaign Design', 'Kamiina Keräys', 'MobilePay', 'Ukraine'],
+    tags: ['Fundraising', 'Campaign Management', 'Campaign Design', 'Kamiina Keräys', 'MobilePay', 'Ukraine'],
   },
   'helsingin-kirjamessut': {
     slug: 'helsingin-kirjamessut',

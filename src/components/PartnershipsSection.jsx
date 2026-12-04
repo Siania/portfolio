@@ -106,7 +106,7 @@ export default function PartnershipsSection({ asPage = false }) {
             </h3>
             <p style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 12 }}>Jan 2026</p>
             <p style={{ fontSize: 15, color: 'var(--text-secondary)', lineHeight: 1.7, margin: 0 }}>
-              Signed 3 sponsors in 2 weeks: selected the partners and drafted the partnership contracts.
+              Sourced 3 sponsors in 2 weeks: selected the partners and drafted the partnership contracts.
             </p>
             <p style={{ marginTop: 12, fontSize: 13, color: accent, marginBottom: 0 }}>View project →</p>
           </Link>
