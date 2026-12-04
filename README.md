@@ -1,16 +1,24 @@
-# React + Vite
+# oksanakozhan.vercel.app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My portfolio: business development and partnerships, with the marketing, legal and systems work behind it.
 
-Currently, two official plugins are available:
+**Live:** [oksanakozhan.vercel.app](https://oksanakozhan.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## What's inside
+- One-page site with sections for BizDev, Systems, Marketing, Projects, Legal and Education, plus a page for each project and course.
+- Pages are pre-rendered at build time, so every route loads as plain HTML and is readable by search engines.
+- Structured data (JSON-LD) describing the person, roles and skills for search.
+- Analytics on CV downloads and contact clicks.
+- Course pages built from university transcripts.
+- Light, dark and dim themes.
 
-## React Compiler
+## Stack
+React · Vite · pre-rendering script · Vercel (deploys on every push to `main`)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Built by Oksana Kozhan with Claude Code.
