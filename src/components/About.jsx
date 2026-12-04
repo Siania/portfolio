@@ -24,15 +24,15 @@ export default function About() {
       >
         <div>
           <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 16, fontSize: 15, textAlign: 'right' }}>
-            I build partnerships that pay off for both sides. At ATAS, a trading software company, I lead strategy
+            At ATAS, a trading software company, I lead strategy
             for incoming affiliate partners: vetting, onboarding, CPA, revenue share and hybrid terms, performance
             reviews, and reporting I automate with AI.
           </p>
           <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 16, fontSize: 15, textAlign: 'right' }}>
             Before that I ran marketing for the Ukrainian Association in Finland for a full year, working with
             partners such as the City of Helsinki and the Embassy of Ukraine. I created and ran a fundraising campaign
-            with MTV3 (ads and newspaper) that raised over €100,000. A law degree with privacy and GDPR practice means the deals I
-            shape stay compliant.
+            with MTV3 (ads and newspaper) that raised over €100,000. I also hold a law degree and
+            have worked on privacy and GDPR compliance.
           </p>
           <p style={{ color: 'var(--text-muted)', lineHeight: 1.8, marginBottom: 0, fontSize: 14, textAlign: 'right' }}>
             {profile.location} · {languages.map((l) => `${l.name} (${l.level.toLowerCase()})`).join(', ')}

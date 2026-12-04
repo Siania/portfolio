@@ -116,7 +116,7 @@ export default function LegalSection({ asPage = false }) {
           </div>
 
           <p style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 16, textAlign: 'center' }}>
-            Articles & Publications
+            Research I contributed to (Legal IT Group)
           </p>
           {articles.map((article) => (
             <a

@@ -124,7 +124,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
       {/* Partners: headline proof for the business development positioning */}
       <div className="reveal glass glass-deep" style={{ marginTop: 32, padding: '24px 28px', borderRadius: 16, maxWidth: 900 }}>
         <div style={{ fontFamily: 'var(--font-accent)', fontSize: 12, fontWeight: 600, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--text-secondary)', marginBottom: 14 }}>
-          Partners on campaigns and events I ran · Ukrainian Association in Finland, 2024–2025
+          Organisations the Ukrainian Association in Finland worked with during my time there, 2024–2025
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center' }}>
           {partners.map((p) => (

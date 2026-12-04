@@ -17,7 +17,7 @@ export const eventProjects = {
       'Critical problem solving with unclear instructions',
       'Guiding and entertaining hundreds of attendees from all over the world',
       'Assisted in testing and development of AI-tools for customer support purposes',
-      'Provided in depth process improvement and feedback for 1600 person event',
+      'Gave the organisers detailed process improvement feedback',
     ],
     testimonial: "We were all impressed by Oksana Kozhan and the way they handled their tasks as a Volunteer. We were especially satisfied to see their responsibilities being executed autonomously, efficiently and reliably. Even in hectic situations, we could trust Oksana Kozhan to take care of their duties and our volunteers with a positive attitude. We are grateful for the inclusive and uplifting team dynamic Oksana Kozhan succeeded in creating. No wonder our attendees praised the event and the customer service. We would be delighted to collaborate with Oksana Kozhan in the future and wish to recommend them for taking on additional responsibilities.",
     aboutSlush: "Slush is a student-driven, not-for-profit movement with the mission to help and create the next generation of groundbreaking entrepreneurs. Today, Slush is the most founder-focused event on earth, bringing together founders, investors, executives, and media for a curated gathering of 13,000 attendees. The event would simply not happen without our 1,700 enthusiastic volunteers, who create the Slush Magic.",

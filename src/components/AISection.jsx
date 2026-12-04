@@ -4,7 +4,7 @@ import SectionCertifications from './CertificationsSection';
 import { profile } from '../data/profile';
 
 const systems = [
-  { title: 'Partnership management hub', desc: 'The tool I run my affiliate partner book from daily: daily data refresh, KPI dashboard, partner prioritisation and a built-in Claude assistant. I built it to decide which partners get my time first; my book has the highest growth of 4 managers in Q4 to date.', note: 'Private (company data) · demo on request' },
+  { title: 'Partnership management hub', desc: 'The tool I run my affiliate partner book from daily: daily data refresh, KPI dashboard, partner prioritisation and a built-in Claude assistant. I built it to decide which partners get my time first.', note: 'Private (company data) · demo on request' },
   { title: 'Exam prep platform', desc: 'Seven exam preps with spaced-repetition cards, timed answers marked against key points, mock exams and a reward layer of mini-games where chips are earned only by studying.', link: 'https://ng302-negotiation-exam-prep.vercel.app' },
   { title: 'Concrete takeoff & bidding tool', desc: 'Reads architectural PDFs with OCR and line detection and turns the measurements into a priced quote for concrete foundations.', note: 'Sold to a client · no longer public' },
   { title: 'Hammer Time Oy website', desc: 'Client website for a concrete construction company in Finland: Finnish and English, project gallery, quote request and feedback forms.', link: 'https://www.hammertime.fi' },
@@ -27,7 +27,7 @@ export default function AISection({ asPage = false }) {
         <div className="reveal reveal-header">
           <div className="accent-line" style={{ background: accent }} />
           <h2 className="section-title">AI & Systems I&rsquo;ve Built</h2>
-          <p className="section-subtitle">Dashboards, automation and products, shipped</p>
+          <p className="section-subtitle">Dashboards, automation and products I have built</p>
         </div>
 
         <div style={{ maxWidth: 900, margin: '0 auto' }}>

@@ -28,8 +28,8 @@ export const uysPendingMetrics = {
 };
 
 export const uysBullets = [
-  'Led marketing, social media and design for the association’s events and campaigns for a full year, growing Facebook reach 57% and Instagram reach 423% year on year',
-  'Planned and ran targeted Meta ad campaigns and an optimised posting schedule that drove 1.9M Facebook views and 12.4K link clicks across Facebook and Instagram',
+  'Managed marketing, social media and design for the association’s events and campaigns (May 2024 – May 2025); Facebook reach up 57% and Instagram reach up 423% year on year (measured 20 May 2024 – 22 Mar 2025)',
+  'Planned and ran targeted Meta ad campaigns and an optimised posting schedule; over the same period the pages logged 1.9M Facebook views and 12.4K link clicks',
   'Created and ran influencer and UGC collaborations, building a network of micro-influencers, creators and artists in the Finnish market',
   'Designed posters, campaign visuals and event materials across the II Ukraine Season festival, including Ukrainian Film Days at Cinema Orion and the Shchedryk concert at Helsinki Cathedral',
   'Created and ran a fundraising campaign with MTV3 (ads and newspaper) that raised over €100,000',

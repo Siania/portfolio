@@ -23,7 +23,7 @@ const currentRole = {
     'Negotiate CPA, revenue share and hybrid terms partner by partner, moving top performers to better terms when their numbers justify it',
     'Run traffic quality and fraud checks, catching risky partners at onboarding instead of at payout',
     'Automated per-partner reporting with Claude Code, replacing manual weekly reports and freeing time for partner strategy',
-    'Built the partnership management hub I run my partner book from daily: daily data refresh, KPI dashboard, partner prioritisation and a built-in Claude assistant. I built it to decide which partners get my time first; my book has the highest growth of 4 managers in Q4 to date',
+    'Built the partnership management hub I run my partner book from daily: daily data refresh, KPI dashboard, partner prioritisation and a built-in Claude assistant. I built it to decide which partners get my time first',
     'Work with partners worldwide in English, Ukrainian and Russian',
   ],
   tags: ['Partner Strategy', 'Affiliate Program', 'Deal Structuring', 'Performance Analytics', 'AI Reporting'],
@@ -31,8 +31,8 @@ const currentRole = {
 
 const lifecycle = [
   { stage: '01', title: 'Vet', desc: 'Incoming partners reviewed for audience fit, traffic quality, and compliance.' },
-  { stage: '02', title: 'Onboard', desc: 'Tracking, creatives, and terms delivered clearly, so traffic starts fast.' },
-  { stage: '03', title: 'Optimize', desc: 'Conversion and cost reviewed weekly; effort follows the data.' },
+  { stage: '02', title: 'Onboard', desc: 'Tracking links, creatives and terms set up at the start.' },
+  { stage: '03', title: 'Optimize', desc: 'Conversion and cost reviewed weekly.' },
   { stage: '04', title: 'Grow', desc: 'Top performers moved to better terms when their numbers justify it.' },
 ];
 
