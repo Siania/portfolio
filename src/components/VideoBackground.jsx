@@ -31,6 +31,9 @@ export default function VideoBackground() {
     if (!video) return;
 
     const handleError = () => setVisible(false);
+    // React sets `muted` only as a property; Safari wants it set before play() to allow autoplay.
+    video.muted = true;
+    video.defaultMuted = true;
     const play = () => video.play().catch(() => {});
 
     video.addEventListener('error', handleError);
@@ -43,7 +46,8 @@ export default function VideoBackground() {
       video.removeEventListener('canplay', play);
       video.removeEventListener('loadeddata', play);
     };
-  }, [playVideo]);
+    // `mounted` is a dependency because the video only exists after the portal mounts.
+  }, [playVideo, mounted]);
 
   if (!visible) return null;
 
@@ -58,7 +62,7 @@ export default function VideoBackground() {
           muted
           loop
           playsInline
-          preload="none"
+          preload="auto"
           disablePictureInPicture
         />
       ) : (
