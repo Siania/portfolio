@@ -9,7 +9,7 @@ const pendingResults = [
   { label: 'Book of 160+ affiliate partners', value: true },
   { label: 'Partner revenue in my book up 160%, Q4 2026 to date vs Q3: the highest growth of 4 managers', value: true },
   { label: 'First-sale rate of my new partners 16%, the highest on the team (team average 11%) since June 2026', value: true },
-  { label: '16 partners made their first sale in the last 90 days; 11 of 12 partners who sold in Q3 sold again in Q4', value: true },
+  { label: 'Sixteen new partners made their first sale in the last 90 days; 11 of 12 partners who sold in Q3 sold again in Q4', value: true },
 ];
 
 const currentRole = {
@@ -23,7 +23,7 @@ const currentRole = {
     'Negotiate CPA, revenue share and hybrid terms partner by partner, moving top performers to better terms when their numbers justify it',
     'Run traffic quality and fraud checks, catching risky partners at onboarding instead of at payout',
     'Automated per-partner reporting with Claude Code, replacing manual weekly reports and freeing time for partner strategy',
-    'Built the partnership management hub I run the program from daily: data pipeline, KPI dashboard, partner prioritisation, mention monitoring and a built-in Claude assistant',
+    'Built the partnership management hub I run my partner book from daily: data pipeline, KPI dashboard, partner prioritisation, mention monitoring and a built-in Claude assistant',
     'Work with partners worldwide in English, Ukrainian and Russian',
   ],
   tags: ['Partner Strategy', 'Affiliate Program', 'Deal Structuring', 'Performance Analytics', 'AI Reporting'],
@@ -93,6 +93,22 @@ export default function PartnershipsSection({ asPage = false }) {
               ))}
             </div>
             <p style={{ marginTop: 14, fontSize: 13, color: accent }}>View role →</p>
+          </Link>
+
+          {/* Closing proof outside ATAS */}
+          <Link
+            to="/projects/young-fashion-show"
+            className="glass-deep section-partners reveal"
+            style={{ display: 'block', padding: 24, borderRadius: 16, marginTop: -16, marginBottom: 32, textDecoration: 'none', color: 'inherit' }}
+          >
+            <h3 style={{ fontFamily: 'var(--font-accent)', fontSize: 18, fontWeight: 600, letterSpacing: '0.04em', marginBottom: 4 }}>
+              Business Assistant & Partnerships Coordinator · Young Fashion Show
+            </h3>
+            <p style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 12 }}>Jan 2026</p>
+            <p style={{ fontSize: 15, color: 'var(--text-secondary)', lineHeight: 1.7, margin: 0 }}>
+              Signed 3 sponsors in 2 weeks: selected the partners and drafted the partnership contracts.
+            </p>
+            <p style={{ marginTop: 12, fontSize: 13, color: accent, marginBottom: 0 }}>View project →</p>
           </Link>
 
           {/* Lifecycle */}

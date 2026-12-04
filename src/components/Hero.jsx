@@ -1,6 +1,6 @@
 import { useRevealOnScroll } from '../hooks/useIntersectionObserver';
 import { track } from '@vercel/analytics';
-import { profile, languages, partners } from '../data/profile';
+import { profile, partners } from '../data/profile';
 
 const ctaStyle = {
   display: 'inline-block',
@@ -17,7 +17,6 @@ const ctaStyle = {
 };
 
 export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
-  const workingLanguages = languages.filter((l) => l.level !== 'Learning').length;
   const [ref, isVisible] = useRevealOnScroll({ threshold: 0.2 });
 
   return (
@@ -72,8 +71,8 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
           marginBottom: 12,
         }}
       >
-        Partner strategy, deal terms and partner growth across {workingLanguages} languages, backed by marketing
-        results and a law degree.
+        Partner strategy, deal terms and partner growth, plus the tools I build to run them: dashboards,
+        automation and AI. Backed by marketing results and a law degree.
       </p>
 
       <p className="reveal" style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 28 }}>
@@ -109,7 +108,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
           { value: '+160%', label: 'Partner revenue, Q4 to date vs Q3 · #1 of 4 managers' },
           { value: '16%', label: 'First-sale rate of new partners (team avg 11%)' },
           { value: '€100,000+', label: 'Raised in one campaign, with MTV3' },
-          { value: String(workingLanguages), label: 'Working languages' },
+          { value: '160+', label: 'Affiliate partners in my book' },
         ].map((stat) => (
           <div key={stat.label} className="glass glass-deep" style={{ padding: '20px 32px', borderRadius: 16 }}>
             <div style={{ fontFamily: 'var(--font-numbers)', fontSize: '2rem', fontWeight: 600, letterSpacing: '0.06em', marginBottom: 6 }}>

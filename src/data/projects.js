@@ -30,7 +30,7 @@ export const eventProjects = {
     section: 'partnerships',
     title: 'Partner Relations & Success Manager',
     org: 'ATAS',
-    period: '2026 – Present',
+    period: 'Feb 2026 – Present · Full-time contract',
     logo: '/projects/atas/logo.png',
     imageAlt: 'ATAS',
     content: [
@@ -55,7 +55,6 @@ export const eventProjects = {
     image: '/projects/young-fashion-show/banner.png',
     imageAlt: 'Young Fashion Show: Oksana Kozhan, Business Assistant & Partnerships Coordinator',
     content: [
-      'Signed 3 sponsors in 2 weeks: selected the partners, drafted the partnership contracts and closed the deals',
       'Business support and partnerships coordination at YFS, the global runway fashion tour for kids and teens ages 3–18',
       'Collaboration with modeling schools, talent agencies, designers, and brands across the U.S.',
       'Partner timelines and deliverables coordinated across multi-city runway events',
@@ -95,7 +94,7 @@ export const eventProjects = {
     slug: 'vpeb-music',
     summary: [
       "Built VPEB Music's social presence organically, from zero, across Instagram, Facebook, LinkedIn, Threads and TikTok",
-      'Reached 623 accounts and 3.2K views in 30 days (14 Jun – 13 Jul 2025) with no paid ads, then ran sponsors and ticketing to show night',
+      'Reached 623 accounts and 3.2K views in 30 days (14 Jun – 13 Jul 2025) with no paid ads, then ran sponsor communication and ticketing through show night',
     ],
     title: 'Marketing Lead',
     org: 'VPEB Music',
@@ -180,7 +179,6 @@ export const marketingProjects = {
 /** Display order for "Selected projects & volunteering" (short gigs, below the paid roles). */
 export const selectedProjectOrder = [
   'vpeb-music',
-  'young-fashion-show',
   'kamina-kerays',
   'helsingin-kirjamessut',
   'lawyers-association',

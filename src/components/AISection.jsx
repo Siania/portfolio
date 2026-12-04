@@ -4,7 +4,7 @@ import SectionCertifications from './CertificationsSection';
 import { profile } from '../data/profile';
 
 const systems = [
-  { title: 'Partnership management hub', desc: 'The tool I run an affiliate program from daily: data pipeline, KPI dashboard, daily sales, partner prioritisation, mention monitoring and a built-in Claude assistant.', note: 'Private (company data) · demo on request' },
+  { title: 'Partnership management hub', desc: 'The tool I run my affiliate partner book from daily: data pipeline, KPI dashboard, daily sales, partner prioritisation, mention monitoring and a built-in Claude assistant.', note: 'Private (company data) · demo on request' },
   { title: 'Exam prep platform', desc: 'Seven exam preps with spaced-repetition cards, timed answers marked against key points, mock exams and a reward layer of mini-games where chips are earned only by studying.', link: 'https://ng302-negotiation-exam-prep.vercel.app' },
   { title: 'Concrete takeoff & bidding tool', desc: 'Reads architectural PDFs with OCR and line detection and turns the measurements into a priced quote for concrete foundations.', note: 'Sold to a client · no longer public' },
   { title: 'Hammer Time Oy website', desc: 'Client website for a concrete construction company in Finland: Finnish and English, project gallery, quote request and feedback forms.', link: 'https://www.hammertime.fi' },
@@ -12,7 +12,7 @@ const systems = [
   { title: 'TokTravel', desc: 'Saves travel places from TikTok, Reels and Shorts into one trip list. Landing page with sign-up flow; app in development.', link: 'https://toktravel.app' },
 ];
 
-const principles = ['Automate the real bottleneck', 'Human review before anything ships', 'Data kept inside sanctioned tools', 'Measured in hours returned'];
+const principles = ['Automate the real bottleneck', 'Human review before anything ships', 'Data kept inside sanctioned tools'];
 
 const stack = ['Claude', 'Claude Code', 'ChatGPT', 'Google Analytics 4', 'Meta Business Suite', 'Notion', 'Microsoft 365'];
 
