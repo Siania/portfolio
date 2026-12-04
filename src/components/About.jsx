@@ -24,8 +24,8 @@ export default function About() {
       >
         <div>
           <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 16, fontSize: 15, textAlign: 'right' }}>
-            At ATAS, a trading software company, I lead strategy
-            for incoming affiliate partners: vetting, onboarding, CPA, revenue share and hybrid terms, performance
+            At ATAS, a trading software company, I do strategic partner
+            management for incoming affiliate partners: vetting, onboarding, CPA, revenue share and hybrid terms, performance
             reviews, and reporting I automate with AI.
           </p>
           <p style={{ color: 'var(--text-secondary)', lineHeight: 1.8, marginBottom: 16, fontSize: 15, textAlign: 'right' }}>

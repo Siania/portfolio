@@ -72,7 +72,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
         }}
       >
         Partner strategy, deal terms and partner growth, plus the tools I build to run them: dashboards,
-        automation and AI. Backed by marketing results and a law degree.
+        automation and AI.
       </p>
 
       <p className="reveal" style={{ fontSize: 14, color: 'var(--text-muted)', marginBottom: 28 }}>
@@ -83,7 +83,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
         className="reveal"
         style={{ display: 'flex', gap: 12, flexWrap: 'wrap', justifyContent: 'center', marginBottom: 40 }}
       >
-        {['Business Development', 'Partnerships', 'Deal Structuring', 'Partner Growth', 'Sponsorship Deals'].map((tag) => (
+        {['Business Development', 'Partnerships', 'Deal Structuring', 'Partner Growth', 'Sponsor Sourcing'].map((tag) => (
           <span key={tag} className="glass pill tag-chip" style={{ padding: '8px 18px' }}>
             {tag}
           </span>
@@ -106,7 +106,7 @@ export default function Hero({ ctaText = 'Explore My Work ↓', onCtaClick }) {
       >
         {[
           { value: '160+', label: 'Affiliate partners in my book' },
-          { value: '+160%', label: 'Partner revenue, Q4 to date vs Q3 · #1 of 4 managers' },
+          { value: '+160%', label: 'Partner revenue in my book, Q4 to date vs Q3' },
           { value: '16%', label: 'First-sale rate of new partners (team avg 11%)' },
           { value: '€100,000+', label: 'Raised in one campaign I ran (MTV3 media partner)' },
         ].map((stat) => (

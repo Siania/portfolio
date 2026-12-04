@@ -4,15 +4,13 @@ import SectionCertifications from './CertificationsSection';
 import { profile } from '../data/profile';
 
 const systems = [
-  { title: 'Partnership management hub', desc: 'The tool I run my affiliate partner book from daily: daily data refresh, KPI dashboard, partner prioritisation and a built-in Claude assistant. I built it to decide which partners get my time first.', note: 'Private (company data) · demo on request' },
+  { title: 'Partnership management hub', desc: 'The tool I run my affiliate partner book from daily: daily data refresh, KPI dashboard, partner prioritisation and a built-in Claude assistant. I use it every day to choose which partners to focus on.', note: 'Private (company data) · demo on request' },
   { title: 'Exam prep platform', desc: 'Seven exam preps with spaced-repetition cards, timed answers marked against key points, mock exams and a reward layer of mini-games where chips are earned only by studying.', link: 'https://ng302-negotiation-exam-prep.vercel.app' },
   { title: 'Concrete takeoff & bidding tool', desc: 'Reads architectural PDFs with OCR and line detection and turns the measurements into a priced quote for concrete foundations.', note: 'Sold to a client · no longer public' },
   { title: 'Hammer Time Oy website', desc: 'Client website for a concrete construction company in Finland: Finnish and English, project gallery, quote request and feedback forms.', link: 'https://www.hammertime.fi' },
   { title: 'Linklingo', desc: 'Rewrites a LinkedIn About section in the user’s own voice from their uploaded documents, switching between OpenAI, Gemini and xAI models.', link: 'https://linklingo.vercel.app' },
   { title: 'TokTravel', desc: 'Saves travel places from TikTok, Reels and Shorts into one trip list. Landing page with sign-up flow; app in development.', link: 'https://toktravel.app' },
 ];
-
-const principles = ['Automate the real bottleneck', 'Human review before anything ships', 'Data kept inside sanctioned tools'];
 
 const stack = ['Claude', 'Claude Code', 'ChatGPT', 'Google Analytics 4', 'Meta Business Suite', 'Notion', 'Microsoft 365'];
 
@@ -62,17 +60,6 @@ export default function AISection({ asPage = false }) {
             <a href={profile.github} target="_blank" rel="noopener noreferrer" className="glass pill" style={{ display: 'inline-block', padding: '10px 20px', fontSize: 14, color: 'inherit', textDecoration: 'none' }}>
               More on GitHub →
             </a>
-          </div>
-
-          <h3 style={{ fontFamily: 'var(--font-accent)', fontSize: 20, fontWeight: 600, letterSpacing: '0.05em', marginBottom: 16 }}>
-            Principles
-          </h3>
-          <div className="glass reveal" style={{ padding: 24, borderRadius: 16, marginBottom: 32 }}>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, justifyContent: 'center' }}>
-              {principles.map((p) => (
-                <span key={p} className="tag-chip" style={{ borderColor: `color-mix(in srgb, ${accent} 50%, transparent)` }}>{p}</span>
-              ))}
-            </div>
           </div>
 
           <h3 style={{ fontFamily: 'var(--font-accent)', fontSize: 20, fontWeight: 600, letterSpacing: '0.05em', marginBottom: 16 }}>

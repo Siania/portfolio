@@ -27,7 +27,7 @@ export const partners = [
 export const profile = {
   name: 'Oksana Kozhan',
   title: 'Business Development & Partnerships',
-  location: 'Based in Rennes, France · Available full-time, remote · EU work-ready (Finland/France)',
+  location: 'Based in Rennes, France · Available full-time, remote, alongside degree studies · EU work-ready (Finland/France)',
   email: 'oksana.kozhan.fi@gmail.com',
   phone: '+358 45 275 6660',
   linkedin: 'https://www.linkedin.com/in/oksana-kozhan/',

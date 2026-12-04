@@ -19,7 +19,7 @@ const currentRole = {
   period: 'Feb 2026 – Present · Full-time contract',
   content: [
     ...pendingResults.filter((r) => r.value).map((r) => r.label),
-    'Lead strategy for incoming affiliate partners, from application review and vetting to onboarding, so approved partners start sending traffic without back-and-forth',
+    'Strategic partner management for incoming affiliate partners, from application review and vetting to onboarding, so approved partners start sending traffic without back-and-forth',
     'Negotiate CPA, revenue share and hybrid terms partner by partner, moving top performers to better terms when their numbers justify it',
     'Run traffic quality and fraud checks, catching risky partners at onboarding instead of at payout',
     'Automated per-partner reporting with Claude Code, replacing manual weekly reports and freeing time for partner strategy',
